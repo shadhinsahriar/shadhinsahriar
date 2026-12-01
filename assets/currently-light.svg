@@ -1,26 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 224" width="1400" height="224" role="img" aria-labelledby="cur-l-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 244" width="1400" height="244" role="img" aria-labelledby="cur-l-t">
   <title id="cur-l-t">Currently — Learning, Exploring, and Practising</title>
-  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
-  <rect x="12" y="12" width="1380" height="204" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
-  <rect x="2" y="2" width="1380" height="204" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
+  <rect x="12" y="12" width="1380" height="224" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
+  <rect x="2" y="2" width="1380" height="224" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
   <line x1="42" y1="2" x2="180" y2="2" stroke="#E0B21F" stroke-width="3"/>
-  <text x="42" y="44" class="t-sans" font-size="14" font-weight="800" letter-spacing="2.4" fill="#8A6D1D">CURRENTLY</text>
-  <g transform="translate(42, 64)">
-    <rect x="0" y="0" width="142" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
-    <circle cx="19" cy="18" r="4.2" fill="C9A227"/>
-    <text x="34" y="23.5" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">Learning</text>
-    <text x="162" y="23.5" class="t-sans" font-size="17.5" font-weight="500" fill="#2C2820">Retrieval-augmented generation, embeddings, neural networks, and model evaluation</text>
+  <text x="42" y="46" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" letter-spacing="2.4" fill="#8A6D1D">CURRENTLY</text>
+  <g transform="translate(42, 68)">
+    <rect x="0" y="0" width="156" height="40" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
+    <circle cx="20" cy="20" r="4.5" fill="C9A227"/>
+    <text x="36" y="26" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#8A6D1D">Learning</text>
+    <text x="178" y="26" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#2C2820">Retrieval-augmented generation, embeddings, neural networks, and model evaluation</text>
   </g>
-  <g transform="translate(42, 110)">
-    <rect x="0" y="0" width="142" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
-    <circle cx="19" cy="18" r="4.2" fill="#C9A227"/>
-    <text x="34" y="23.5" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">Exploring</text>
-    <text x="162" y="23.5" class="t-sans" font-size="17.5" font-weight="500" fill="#2C2820">Robotics fundamentals—sensors, control systems, embedded programming, and computer vision</text>
+  <g transform="translate(42, 118)">
+    <rect x="0" y="0" width="156" height="40" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
+    <circle cx="20" cy="20" r="4.5" fill="#C9A227"/>
+    <text x="36" y="26" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#8A6D1D">Exploring</text>
+    <text x="178" y="26" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#2C2820">Robotics fundamentals—sensors, control systems, embedded programming, and computer vision</text>
   </g>
-  <g transform="translate(42, 156)">
-    <rect x="0" y="0" width="142" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
-    <circle cx="19" cy="18" r="4.2" fill="#8A6D1D"/>
-    <text x="34" y="23.5" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">Practising</text>
-    <text x="162" y="23.5" class="t-sans" font-size="17.5" font-weight="500" fill="#2C2820">Data structures and algorithmic problem solving on LeetCode and Codeforces</text>
+  <g transform="translate(42, 168)">
+    <rect x="0" y="0" width="156" height="40" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
+    <circle cx="20" cy="20" r="4.5" fill="#8A6D1D"/>
+    <text x="36" y="26" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#8A6D1D">Practising</text>
+    <text x="178" y="26" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#2C2820">Data structures and algorithmic problem solving on LeetCode and Codeforces</text>
   </g>
 </svg>

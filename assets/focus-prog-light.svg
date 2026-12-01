@@ -1,27 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 244" width="1400" height="244" role="img" aria-labelledby="foc-prog-l-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 264" width="1400" height="264" role="img" aria-labelledby="foc-prog-l-t">
   <title id="foc-prog-l-t">Focus Area 04: Programming & Problem Solving — LeetCode, Codeforces, algorithms</title>
-  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
-  <rect x="12" y="12" width="1380" height="224" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.62"/>
-  <rect x="2" y="2" width="1380" height="224" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
+  <rect x="12" y="12" width="1380" height="244" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.62"/>
+  <rect x="2" y="2" width="1380" height="244" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
   <line x1="42" y1="2" x2="176" y2="2" stroke="#E0B21F" stroke-width="3"/>
   <g transform="translate(42, 34)">
-    <rect x="0" y="0" width="52" height="52" rx="12" fill="#FFFFFF" stroke="#C9A227" stroke-width="1.5"/>
-    <polyline points="19,17 12,26 19,35" fill="none" stroke="#8A6D1D" stroke-width="1.9"/>
-    <polyline points="33,17 40,26 33,35" fill="none" stroke="#8A6D1D" stroke-width="1.9"/>
-    <line x1="28" y1="15" x2="24" y2="37" stroke="#C9A227" stroke-width="1.7"/>
+    <rect x="0" y="0" width="56" height="56" rx="13" fill="#FFFFFF" stroke="#C9A227" stroke-width="1.5"/>
+    <polyline points="20,18 13,28 20,38" fill="none" stroke="#8A6D1D" stroke-width="2"/>
+    <polyline points="36,18 43,28 36,38" fill="none" stroke="#8A6D1D" stroke-width="2"/>
+    <line x1="30" y1="16" x2="26" y2="40" stroke="#C9A227" stroke-width="1.8"/>
   </g>
-  <text x="112" y="55" class="t-sans" font-size="25" font-weight="800" letter-spacing="-0.4" fill="#14120C">Programming & Problem Solving</text>
+  <text x="116" y="60" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="bold" letter-spacing="-0.4" fill="#14120C">Programming & Problem Solving</text>
   
-  <text x="112" y="80" class="t-sans" font-size="13.5" font-weight="800" letter-spacing="1.8" fill="#8A6D1D">FOCUS AREA 04</text>
-  <text x="42" y="126" class="t-sans" font-size="18.5" font-weight="500" fill="#363128">Sharpening algorithmic thinking, data structures, and clean implementation through regular practice on LeetCode and Codeforces.</text>
-  <g transform="translate(42, 162)">
-    <rect x="0" y="0" width="112" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
-    <text x="56.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">LeetCode</text>
-<rect x="122" y="0" width="128" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
-    <text x="186.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">Codeforces</text>
-<rect x="260" y="0" width="120" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
-    <text x="320.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">Algorithms</text>
-<rect x="390" y="0" width="162" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
-    <text x="471.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">Data Structures</text>
+  <text x="116" y="87" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" letter-spacing="1.8" fill="#8A6D1D">FOCUS AREA 04</text>
+  <text x="42" y="136" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" fill="#363128">Sharpening algorithmic thinking, data structures, and clean implementation through regular practice on LeetCode and Codeforces.</text>
+  <g transform="translate(42, 174)">
+    <rect x="0" y="0" width="132" height="42" rx="9" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <text x="66.0" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">LeetCode</text>
+<rect x="144" y="0" width="154" height="42" rx="9" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <text x="221.0" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">Codeforces</text>
+<rect x="310" y="0" width="142" height="42" rx="9" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <text x="381.0" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">Algorithms</text>
+<rect x="464" y="0" width="190" height="42" rx="9" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <text x="559.0" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">Data Structures</text>
   </g>
 </svg>

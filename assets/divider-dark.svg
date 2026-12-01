@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 40" width="1400" height="40" role="img" aria-labelledby="div-d-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 44" width="1400" height="44" role="img" aria-labelledby="div-d-t">
   <title id="div-d-t">Section Divider</title>
-  <line x1="0" y1="20" x2="652" y2="20" stroke="#2A251B" stroke-width="1.5"/>
-  <line x1="748" y1="20" x2="1400" y2="20" stroke="#2A251B" stroke-width="1.5"/>
-  <circle cx="656" cy="20" r="2.5" fill="#C9A227" opacity="0.7"/>
-  <circle cx="744" cy="20" r="2.5" fill="#C9A227" opacity="0.7"/>
-  <rect x="684" y="15" width="40" height="12" rx="3" fill="#0B0B0D" stroke="#8A6D1D" stroke-width="1.2"/>
-  <rect x="678" y="11" width="40" height="12" rx="3" fill="#151419" stroke="#E0B21F" stroke-width="1.6"/>
+  <line x1="0" y1="22" x2="652" y2="22" stroke="#2A251B" stroke-width="1.6"/>
+  <line x1="748" y1="22" x2="1400" y2="22" stroke="#2A251B" stroke-width="1.6"/>
+  <circle cx="656" cy="22" r="2.8" fill="#C9A227" opacity="0.75"/>
+  <circle cx="744" cy="22" r="2.8" fill="#C9A227" opacity="0.75"/>
+  <rect x="684" y="17" width="42" height="13" rx="3" fill="#0B0B0D" stroke="#8A6D1D" stroke-width="1.2"/>
+  <rect x="678" y="13" width="42" height="13" rx="3" fill="#151419" stroke="#E0B21F" stroke-width="1.7"/>
 </svg>

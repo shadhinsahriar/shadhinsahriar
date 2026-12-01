@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 176" width="1400" height="176" role="img" aria-labelledby="about-l-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 192" width="1400" height="192" role="img" aria-labelledby="about-l-t">
   <title id="about-l-t">About Shadhin — Sahriar Ekhlas</title>
-  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
-  <rect x="12" y="12" width="1380" height="156" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
-  <rect x="2" y="2" width="1380" height="156" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
+  <rect x="12" y="12" width="1380" height="172" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
+  <rect x="2" y="2" width="1380" height="172" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
   <line x1="42" y1="2" x2="180" y2="2" stroke="#E0B21F" stroke-width="3"/>
-  <text x="42" y="42" class="t-sans" font-size="14" font-weight="800" letter-spacing="2.4" fill="#8A6D1D">ABOUT</text>
-  <text x="42" y="78" class="t-sans" font-size="18.5" font-weight="500" fill="#2C2820">Hi, I'm Shadhin (Sahriar Ekhlas), a Computer Science student at Daffodil International University in Bangladesh.</text>
-  <text x="42" y="108" class="t-sans" font-size="18.5" font-weight="500" fill="#2C2820">I'm working toward a career in Artificial Intelligence, Machine Learning, and Robotics—drawn to how software systems</text>
-  <text x="42" y="138" class="t-sans" font-size="18.5" font-weight="500" fill="#2C2820">learn from data, reason over context, and eventually interact with the physical world through sensing and control.</text>
+  <text x="42" y="44" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" letter-spacing="2.4" fill="#8A6D1D">ABOUT</text>
+  <text x="42" y="82" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" fill="#2C2820">Hi, I'm Shadhin (Sahriar Ekhlas), a Computer Science student at Daffodil International University in Bangladesh.</text>
+  <text x="42" y="114" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" fill="#2C2820">I'm working toward a career in Artificial Intelligence, Machine Learning, and Robotics—drawn to how software systems</text>
+  <text x="42" y="146" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" fill="#2C2820">learn from data, reason over context, and eventually interact with the physical world through sensing and control.</text>
 </svg>

@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 72" width="1400" height="72" role="img" aria-labelledby="ft-l-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 80" width="1400" height="80" role="img" aria-labelledby="ft-l-t">
   <title id="ft-l-t">Footer — Learning in public. Thanks for stopping by.</title>
-  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
-  <rect x="2" y="2" width="1396" height="68" rx="16" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.3"/>
+  <rect x="2" y="2" width="1396" height="76" rx="16" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.3"/>
   <line x1="42" y1="2" x2="1358" y2="2" stroke="#8A6D1D" stroke-width="2"/>
-  <text x="700" y="42" text-anchor="middle" class="t-sans" font-size="16" font-weight="700" fill="#2C2820">Learning in public. Thanks for stopping by.</text>
+  <text x="700" y="47" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#2C2820">Learning in public. Thanks for stopping by.</text>
 </svg>

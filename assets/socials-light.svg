@@ -1,50 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 156" width="1400" height="156" role="img" aria-labelledby="soc-l-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 168" width="1400" height="168" role="img" aria-labelledby="soc-l-t">
   <title id="soc-l-t">Find Me — GitHub, LinkedIn, Portfolio, Codeforces, LeetCode, Instagram, Facebook</title>
-  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
-  <rect x="12" y="12" width="1380" height="136" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
-  <rect x="2" y="2" width="1380" height="136" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
+  <rect x="12" y="12" width="1380" height="148" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
+  <rect x="2" y="2" width="1380" height="148" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
   <line x1="42" y1="2" x2="180" y2="2" stroke="#E0B21F" stroke-width="3"/>
-  <text x="42" y="42" class="t-sans" font-size="14" font-weight="800" letter-spacing="2.4" fill="#8A6D1D">FIND ME</text>
-  <g transform="translate(42, 66)">
-    <rect x="0" y="0" width="174" height="52" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
-    <polygon points="22,20 28,26 22,32 16,26" fill="#8A6D1D"/>
-    <text x="38" y="31.5" class="t-sans" font-size="15.5" font-weight="700" fill="#14120C">GitHub</text>
-    <text x="156" y="31.5" text-anchor="end" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">↗</text>
+  <text x="42" y="46" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" letter-spacing="2.4" fill="#8A6D1D">FIND ME</text>
+  <g transform="translate(42, 70)">
+    <rect x="0" y="0" width="174" height="58" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <polygon points="20,23 26,29 20,35 14,29" fill="#8A6D1D"/>
+    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#14120C">GitHub</text>
+    <text x="158" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">↗</text>
   </g>
-  <g transform="translate(228, 66)">
-    <rect x="0" y="0" width="184" height="52" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
-    <polygon points="22,20 28,26 22,32 16,26" fill="#8A6D1D"/>
-    <text x="38" y="31.5" class="t-sans" font-size="15.5" font-weight="700" fill="#14120C">LinkedIn</text>
-    <text x="166" y="31.5" text-anchor="end" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">↗</text>
+  <g transform="translate(228, 70)">
+    <rect x="0" y="0" width="184" height="58" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <polygon points="20,23 26,29 20,35 14,29" fill="#8A6D1D"/>
+    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#14120C">LinkedIn</text>
+    <text x="168" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">↗</text>
   </g>
-  <g transform="translate(424, 66)">
-    <rect x="0" y="0" width="188" height="52" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
-    <polygon points="22,20 28,26 22,32 16,26" fill="#8A6D1D"/>
-    <text x="38" y="31.5" class="t-sans" font-size="15.5" font-weight="700" fill="#14120C">Portfolio</text>
-    <text x="170" y="31.5" text-anchor="end" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">↗</text>
+  <g transform="translate(424, 70)">
+    <rect x="0" y="0" width="188" height="58" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <polygon points="20,23 26,29 20,35 14,29" fill="#8A6D1D"/>
+    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#14120C">Portfolio</text>
+    <text x="172" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">↗</text>
   </g>
-  <g transform="translate(624, 66)">
-    <rect x="0" y="0" width="198" height="52" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
-    <polygon points="22,20 28,26 22,32 16,26" fill="#8A6D1D"/>
-    <text x="38" y="31.5" class="t-sans" font-size="15.5" font-weight="700" fill="#14120C">Codeforces</text>
-    <text x="180" y="31.5" text-anchor="end" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">↗</text>
+  <g transform="translate(624, 70)">
+    <rect x="0" y="0" width="198" height="58" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <polygon points="20,23 26,29 20,35 14,29" fill="#8A6D1D"/>
+    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#14120C">Codeforces</text>
+    <text x="182" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">↗</text>
   </g>
-  <g transform="translate(834, 66)">
-    <rect x="0" y="0" width="186" height="52" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
-    <polygon points="22,20 28,26 22,32 16,26" fill="#8A6D1D"/>
-    <text x="38" y="31.5" class="t-sans" font-size="15.5" font-weight="700" fill="#14120C">LeetCode</text>
-    <text x="168" y="31.5" text-anchor="end" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">↗</text>
+  <g transform="translate(834, 70)">
+    <rect x="0" y="0" width="186" height="58" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <polygon points="20,23 26,29 20,35 14,29" fill="#8A6D1D"/>
+    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#14120C">LeetCode</text>
+    <text x="170" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">↗</text>
   </g>
-  <g transform="translate(1032, 66)">
-    <rect x="0" y="0" width="160" height="52" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
-    <polygon points="22,20 28,26 22,32 16,26" fill="#8A6D1D"/>
-    <text x="38" y="31.5" class="t-sans" font-size="15.5" font-weight="700" fill="#14120C">Instagram</text>
-    <text x="142" y="31.5" text-anchor="end" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">↗</text>
+  <g transform="translate(1032, 70)">
+    <rect x="0" y="0" width="160" height="58" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <polygon points="20,23 26,29 20,35 14,29" fill="#8A6D1D"/>
+    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#14120C">Instagram</text>
+    <text x="144" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">↗</text>
   </g>
-  <g transform="translate(1204, 66)">
-    <rect x="0" y="0" width="154" height="52" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
-    <polygon points="22,20 28,26 22,32 16,26" fill="#8A6D1D"/>
-    <text x="38" y="31.5" class="t-sans" font-size="15.5" font-weight="700" fill="#14120C">Facebook</text>
-    <text x="136" y="31.5" text-anchor="end" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">↗</text>
+  <g transform="translate(1204, 70)">
+    <rect x="0" y="0" width="154" height="58" rx="10" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
+    <polygon points="20,23 26,29 20,35 14,29" fill="#8A6D1D"/>
+    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#14120C">Facebook</text>
+    <text x="138" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#8A6D1D">↗</text>
   </g>
 </svg>
