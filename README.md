@@ -27,7 +27,7 @@
 
 <br>
 
-<!-- FOCUS AREA 01: ARTIFICIAL INTELLIGENCE -->
+<!-- FOCUS AREA 01: ARTIFICIAL INTELLIGENCE (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-ai-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/focus-ai-light.svg">
@@ -36,7 +36,7 @@
 
 <br>
 
-<!-- FOCUS AREA 02: MACHINE LEARNING -->
+<!-- FOCUS AREA 02: MACHINE LEARNING (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-ml-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/focus-ml-light.svg">
@@ -45,7 +45,7 @@
 
 <br>
 
-<!-- FOCUS AREA 03: ROBOTICS -->
+<!-- FOCUS AREA 03: ROBOTICS (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-robotics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/focus-robotics-light.svg">
@@ -54,7 +54,7 @@
 
 <br>
 
-<!-- FOCUS AREA 04: PROGRAMMING & PROBLEM SOLVING -->
+<!-- FOCUS AREA 04: PROGRAMMING & PROBLEM SOLVING (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-prog-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/focus-prog-light.svg">
@@ -72,16 +72,16 @@
 
 <br>
 
-<!-- TECHNICAL TOOLBOX -->
+<!-- TOOLBOX & STACK (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg">
-  <img src="assets/toolbox-dark.svg" alt="Technical Toolbox — AI and LLM, Backend, Languages, Databases, DevOps and Tools, Familiar With" width="100%" style="width: 100%; max-width: 100%; display: block;">
+  <img src="assets/toolbox-dark.svg" alt="Toolbox: Languages Python, Java, C, C++ and active learning tracks" width="100%" style="width: 100%; max-width: 100%; display: block;">
 </picture>
 
 <br>
 
-<!-- FEATURED PROJECT: PUSTIBONDHU AI -->
+<!-- FEATURED PROJECT: PUSTIBONDHU AI (FULL WIDTH) -->
 <a href="https://github.com/shadhinsahriar/PustiBondhu-ai">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-pustibondhu-dark.svg">
@@ -92,7 +92,7 @@
 
 <br>
 
-<!-- CURRENTLY -->
+<!-- CURRENTLY (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/currently-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/currently-light.svg">
@@ -110,7 +110,7 @@
 
 <br>
 
-<!-- FIND ME & SOCIALS CARD -->
+<!-- FIND ME & SOCIALS CARD (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/socials-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/socials-light.svg">
@@ -119,7 +119,7 @@
 
 <br>
 
-<!-- FOOTER CARD -->
+<!-- FOOTER CARD (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
