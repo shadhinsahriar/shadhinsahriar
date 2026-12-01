@@ -1,49 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 168" width="1400" height="168" role="img" aria-labelledby="soc-d-t">
-  <title id="soc-d-t">Find Me — GitHub, LinkedIn, Portfolio, Codeforces, LeetCode, Instagram, Facebook</title>
-  <rect x="12" y="12" width="1380" height="148" rx="20" fill="#09090B" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
-  <rect x="2" y="2" width="1380" height="148" rx="20" fill="#141418" stroke="#383122" stroke-width="1.4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 190" width="1400" height="190" role="img" aria-labelledby="soc-d-t">
+  <title id="soc-d-t">Find Me — Social and developer profiles</title>
+
+  <rect x="12" y="12" width="1380" height="166" rx="20" fill="#09090B" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
+  <rect x="2" y="2" width="1380" height="166" rx="20" fill="#141418" stroke="#383122" stroke-width="1.4"/>
   <line x1="42" y1="2" x2="180" y2="2" stroke="#E0B21F" stroke-width="3"/>
-  <text x="42" y="46" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" letter-spacing="2.4" fill="#E0B21F">FIND ME</text>
-  <g transform="translate(42, 70)">
-    <rect x="0" y="0" width="174" height="58" rx="10" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <polygon points="20,23 26,29 20,35 14,29" fill="#E0B21F"/>
-    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#F7F4EC">GitHub</text>
-    <text x="158" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#C9A227">↗</text>
-  </g>
-  <g transform="translate(228, 70)">
-    <rect x="0" y="0" width="184" height="58" rx="10" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <polygon points="20,23 26,29 20,35 14,29" fill="#E0B21F"/>
-    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#F7F4EC">LinkedIn</text>
-    <text x="168" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#C9A227">↗</text>
-  </g>
-  <g transform="translate(424, 70)">
-    <rect x="0" y="0" width="188" height="58" rx="10" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <polygon points="20,23 26,29 20,35 14,29" fill="#E0B21F"/>
-    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#F7F4EC">Portfolio</text>
-    <text x="172" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#C9A227">↗</text>
-  </g>
-  <g transform="translate(624, 70)">
-    <rect x="0" y="0" width="198" height="58" rx="10" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <polygon points="20,23 26,29 20,35 14,29" fill="#E0B21F"/>
-    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#F7F4EC">Codeforces</text>
-    <text x="182" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#C9A227">↗</text>
-  </g>
-  <g transform="translate(834, 70)">
-    <rect x="0" y="0" width="186" height="58" rx="10" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <polygon points="20,23 26,29 20,35 14,29" fill="#E0B21F"/>
-    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#F7F4EC">LeetCode</text>
-    <text x="170" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#C9A227">↗</text>
-  </g>
-  <g transform="translate(1032, 70)">
-    <rect x="0" y="0" width="160" height="58" rx="10" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <polygon points="20,23 26,29 20,35 14,29" fill="#E0B21F"/>
-    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#F7F4EC">Instagram</text>
-    <text x="144" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#C9A227">↗</text>
-  </g>
-  <g transform="translate(1204, 70)">
-    <rect x="0" y="0" width="154" height="58" rx="10" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <polygon points="20,23 26,29 20,35 14,29" fill="#E0B21F"/>
-    <text x="34" y="35" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#F7F4EC">Facebook</text>
-    <text x="138" y="35" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#C9A227">↗</text>
-  </g>
+
+  <text x="42" y="47" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" letter-spacing="2.4" fill="#E0B21F">FIND ME</text>
+
+  <!-- GitHub -->
+  <a href="https://github.com/shadhinsahriar" target="_blank" rel="noopener noreferrer">
+    <g transform="translate(40, 72)" cursor="pointer">
+      <rect width="180" height="76" rx="12" fill="#0B0B0D" stroke="#C9A227" stroke-width="1.4"/>
+      <polygon points="27,30 34,37 27,44 20,37" fill="#E0B21F"/>
+      <text x="46" y="44" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#F7F4EC">GitHub</text>
+      <text x="157" y="43" text-anchor="end" font-size="19" font-weight="bold" fill="#C9A227">↗</text>
+    </g>
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/shadhinsahriar/" target="_blank" rel="noopener noreferrer">
+    <g transform="translate(230, 72)" cursor="pointer">
+      <rect width="180" height="76" rx="12" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
+      <polygon points="27,30 34,37 27,44 20,37" fill="#E0B21F"/>
+      <text x="46" y="44" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#F7F4EC">LinkedIn</text>
+      <text x="157" y="43" text-anchor="end" font-size="19" font-weight="bold" fill="#C9A227">↗</text>
+    </g>
+  </a>
+
+  <!-- Portfolio -->
+  <a href="https://sahriar.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <g transform="translate(420, 72)" cursor="pointer">
+      <rect width="180" height="76" rx="12" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
+      <polygon points="27,30 34,37 27,44 20,37" fill="#E0B21F"/>
+      <text x="46" y="44" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#F7F4EC">Portfolio</text>
+      <text x="157" y="43" text-anchor="end" font-size="19" font-weight="bold" fill="#C9A227">↗</text>
+    </g>
+  </a>
+
+  <!-- Codeforces -->
+  <a href="https://codeforces.com/profile/shadhinsahriar" target="_blank" rel="noopener noreferrer">
+    <g transform="translate(610, 72)" cursor="pointer">
+      <rect width="180" height="76" rx="12" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
+      <polygon points="27,30 34,37 27,44 20,37" fill="#E0B21F"/>
+      <text x="46" y="44" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#F7F4EC">Codeforces</text>
+      <text x="157" y="43" text-anchor="end" font-size="19" font-weight="bold" fill="#C9A227">↗</text>
+    </g>
+  </a>
+
+  <!-- LeetCode -->
+  <a href="https://leetcode.com/u/shadhinsahriar/" target="_blank" rel="noopener noreferrer">
+    <g transform="translate(800, 72)" cursor="pointer">
+      <rect width="180" height="76" rx="12" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
+      <polygon points="27,30 34,37 27,44 20,37" fill="#E0B21F"/>
+      <text x="46" y="44" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#F7F4EC">LeetCode</text>
+      <text x="157" y="43" text-anchor="end" font-size="19" font-weight="bold" fill="#C9A227">↗</text>
+    </g>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/shadhinsahriar" target="_blank" rel="noopener noreferrer">
+    <g transform="translate(990, 72)" cursor="pointer">
+      <rect width="180" height="76" rx="12" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
+      <polygon points="27,30 34,37 27,44 20,37" fill="#E0B21F"/>
+      <text x="46" y="44" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#F7F4EC">Instagram</text>
+      <text x="157" y="43" text-anchor="end" font-size="19" font-weight="bold" fill="#C9A227">↗</text>
+    </g>
+  </a>
+
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/shadhinsahriar" target="_blank" rel="noopener noreferrer">
+    <g transform="translate(1180, 72)" cursor="pointer">
+      <rect width="180" height="76" rx="12" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
+      <polygon points="27,30 34,37 27,44 20,37" fill="#E0B21F"/>
+      <text x="46" y="44" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#F7F4EC">Facebook</text>
+      <text x="157" y="43" text-anchor="end" font-size="19" font-weight="bold" fill="#C9A227">↗</text>
+    </g>
+  </a>
 </svg>

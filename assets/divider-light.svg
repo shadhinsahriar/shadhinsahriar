@@ -1,9 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 44" width="1400" height="44" role="img" aria-labelledby="div-l-t">
-  <title id="div-l-t">Section Divider</title>
-  <line x1="0" y1="22" x2="652" y2="22" stroke="#E2D9C5" stroke-width="1.6"/>
-  <line x1="748" y1="22" x2="1400" y2="22" stroke="#E2D9C5" stroke-width="1.6"/>
-  <circle cx="656" cy="22" r="2.8" fill="#C9A227" opacity="0.75"/>
-  <circle cx="744" cy="22" r="2.8" fill="#C9A227" opacity="0.75"/>
-  <rect x="684" y="17" width="42" height="13" rx="3" fill="#F7F5EE" stroke="#8A6D1D" stroke-width="1.2"/>
-  <rect x="678" y="13" width="42" height="13" rx="3" fill="#FFFFFF" stroke="#8A6D1D" stroke-width="1.7"/>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1400 72"
+     width="100%"
+     height="72"
+     role="img"
+     aria-label="Light section divider">
+
+  <title>Section Divider — Light Theme</title>
+
+  <line x1="0" y1="36" x2="620" y2="36"
+        stroke="#E2D9C5" stroke-width="2"/>
+
+  <line x1="780" y1="36" x2="1400" y2="36"
+        stroke="#E2D9C5" stroke-width="2"/>
+
+  <circle cx="628" cy="36" r="4"
+          fill="#C9A227" opacity="0.75"/>
+
+  <circle cx="772" cy="36" r="4"
+          fill="#C9A227" opacity="0.75"/>
+
+  <rect x="666" y="25" width="68" height="22" rx="5"
+        fill="#F7F5EE" stroke="#8A6D1D" stroke-width="1.5"/>
+
+  <rect x="658" y="17" width="68" height="22" rx="5"
+        fill="#FFFFFF" stroke="#8A6D1D" stroke-width="2"/>
+
 </svg>

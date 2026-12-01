@@ -1,3 +1,4 @@
+```html
 <div align="center">
 
 <!-- HERO BANNER -->
@@ -27,7 +28,7 @@
 
 <br>
 
-<!-- FOCUS AREA 01: ARTIFICIAL INTELLIGENCE (FULL WIDTH) -->
+<!-- FOCUS AREA 01: ARTIFICIAL INTELLIGENCE -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-ai-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/focus-ai-light.svg">
@@ -36,7 +37,7 @@
 
 <br>
 
-<!-- FOCUS AREA 02: MACHINE LEARNING (FULL WIDTH) -->
+<!-- FOCUS AREA 02: MACHINE LEARNING -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-ml-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/focus-ml-light.svg">
@@ -45,7 +46,7 @@
 
 <br>
 
-<!-- FOCUS AREA 03: ROBOTICS (FULL WIDTH) -->
+<!-- FOCUS AREA 03: ROBOTICS -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-robotics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/focus-robotics-light.svg">
@@ -54,7 +55,7 @@
 
 <br>
 
-<!-- FOCUS AREA 04: PROGRAMMING & PROBLEM SOLVING (FULL WIDTH) -->
+<!-- FOCUS AREA 04: PROGRAMMING & PROBLEM SOLVING -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/focus-prog-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/focus-prog-light.svg">
@@ -72,16 +73,16 @@
 
 <br>
 
-<!-- TOOLBOX & STACK (FULL WIDTH) -->
+<!-- TECHNICAL TOOLBOX -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg">
-  <img src="assets/toolbox-dark.svg" alt="Toolbox: Languages Python, Java, C, C++ and active learning tracks" width="100%" style="width: 100%; max-width: 100%; display: block;">
+  <img src="assets/toolbox-dark.svg" alt="Technical Toolbox — AI and LLM, Backend, Languages, Databases, DevOps and Tools, Familiar With" width="100%" style="width: 100%; max-width: 100%; display: block;">
 </picture>
 
 <br>
 
-<!-- FEATURED PROJECT: PUSTIBONDHU AI (FULL WIDTH) -->
+<!-- FEATURED PROJECT: PUSTIBONDHU AI -->
 <a href="https://github.com/shadhinsahriar/PustiBondhu-ai">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-pustibondhu-dark.svg">
@@ -92,7 +93,7 @@
 
 <br>
 
-<!-- CURRENTLY (FULL WIDTH) -->
+<!-- CURRENTLY -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/currently-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/currently-light.svg">
@@ -110,7 +111,7 @@
 
 <br>
 
-<!-- FIND ME & SOCIALS CARD (FULL WIDTH) -->
+<!-- FIND ME & SOCIALS CARD -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/socials-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/socials-light.svg">
@@ -119,26 +120,7 @@
 
 <br>
 
-<!-- INTERACTIVE CLICKABLE LINK BAR -->
-<p>
-  <a href="https://github.com/shadhinsahriar"><strong>GitHub</strong></a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/shadhinsahriar/"><strong>LinkedIn</strong></a> &nbsp;•&nbsp;
-  <!-- [PORTFOLIO_URL] Replace href below if your portfolio URL changes -->
-  <a href="https://shadhinsahriar.github.io/"><strong>Portfolio</strong></a> &nbsp;•&nbsp;
-  <a href="https://codeforces.com/profile/shadhinsahriar"><strong>Codeforces</strong></a> &nbsp;•&nbsp;
-  <a href="https://leetcode.com/u/shadhinsahriar/"><strong>LeetCode</strong></a> &nbsp;•&nbsp;
-  <a href="https://www.instagram.com/shadhinsahriar"><strong>Instagram</strong></a> &nbsp;•&nbsp;
-  <a href="https://www.facebook.com/shadhinsahriar"><strong>Facebook</strong></a>
-  <!-- [ADD_LATER] Uncomment any slot below and paste your URL:
-  &nbsp;•&nbsp; <a href="https://www.reddit.com/user/YOUR_HANDLE">Reddit</a>
-  &nbsp;•&nbsp; <a href="https://x.com/YOUR_HANDLE">X</a>
-  &nbsp;•&nbsp; <a href="https://www.youtube.com/@YOUR_HANDLE">YouTube</a>
-  &nbsp;•&nbsp; <a href="https://t.me/YOUR_HANDLE">Telegram</a>
-  &nbsp;•&nbsp; <a href="https://discord.com/users/YOUR_ID">Discord</a>
-  -->
-</p>
-
-<!-- FOOTER CARD (FULL WIDTH) -->
+<!-- FOOTER CARD -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
@@ -146,3 +128,4 @@
 </picture>
 
 </div>
+```

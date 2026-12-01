@@ -1,62 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 304" width="1400" height="304" role="img" aria-labelledby="tb-d-t">
-  <title id="tb-d-t">Toolbox — Languages (Python, Java, C, C++) and Learning</title>
-  <rect x="12" y="12" width="1380" height="284" rx="20" fill="#09090B" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
-  <rect x="2" y="2" width="1380" height="284" rx="20" fill="#141418" stroke="#383122" stroke-width="1.4"/>
-  <line x1="42" y1="2" x2="180" y2="2" stroke="#E0B21F" stroke-width="3"/>
-  <text x="42" y="48" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" letter-spacing="2.4" fill="#E0B21F">TOOLBOX</text>
-  <line x1="42" y1="68" x2="1358" y2="68" stroke="#2A251B" stroke-width="1.2"/>
 
-  <text x="42" y="108" font-family="Arial, Helvetica, sans-serif" font-size="19.5" font-weight="bold" fill="#F7F4EC">Languages</text>
-  <text x="156" y="108" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="normal" fill="#9E9789">Comfortable working in</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 656" width="1400" height="656" role="img" aria-labelledby="tb-d-title">
+  <title id="tb-d-title">Technical Toolbox — Skills and Technologies</title>
 
-  <g transform="translate(42, 130)">
-    <rect x="5" y="5" width="166" height="122" rx="14" fill="#09090B" stroke="#8A6D1D" stroke-width="1"/>
-    <rect x="0" y="0" width="166" height="122" rx="14" fill="#0E0E12" stroke="#3A3323" stroke-width="1.35"/>
-    <rect x="18" y="16" width="44" height="44" rx="10" fill="#1C1810" stroke="#C9A227" stroke-width="1.4"/>
-    <text x="40" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#E0B21F">Py</text>
-    <text x="18" y="94" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#F7F4EC">Python</text>
+  <!-- Background -->
+  <rect x="12" y="12" width="1376" height="632" rx="22"
+        fill="#09090B" stroke="#8A6D1D" stroke-width="1.1" opacity=".65"/>
+  <rect x="2" y="2" width="1376" height="632" rx="22"
+        fill="#141418" stroke="#383122" stroke-width="1.5"/>
+  <line x1="42" y1="2" x2="205" y2="2" stroke="#E0B21F" stroke-width="3"/>
+
+  <!-- Header -->
+  <text x="42" y="58" font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="bold" letter-spacing="1.4"
+        fill="#F7F4EC">TECHNICAL TOOLBOX</text>
+
+  <rect x="1130" y="27" width="218" height="36" rx="18"
+        fill="#1C1810" stroke="#3A3323" stroke-width="1"/>
+  <text x="1239" y="51" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="18"
+        font-weight="bold" fill="#E0B21F">Skills &amp; Technologies</text>
+
+  <line x1="42" y1="86" x2="1358" y2="86"
+        stroke="#383122" stroke-width="1.2"/>
+
+  <!-- AI & LLM -->
+  <g transform="translate(44,119)" stroke="#E0B21F" stroke-width="2.6"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 4 C12 -2 5 8 9 16 C1 23 7 34 17 31 C22 38 32 31 29 23 C37 15 31 4 22 4Z"/>
+    <path d="M18 5 V31 M18 12 H25 M18 21 H27 M11 14 H16 M23 28 H29"/>
+    <circle cx="26" cy="12" r="2" fill="#E0B21F" stroke="none"/>
+    <circle cx="27" cy="21" r="2" fill="#E0B21F" stroke="none"/>
   </g>
-  <g transform="translate(226, 130)">
-    <rect x="5" y="5" width="166" height="122" rx="14" fill="#09090B" stroke="#8A6D1D" stroke-width="1"/>
-    <rect x="0" y="0" width="166" height="122" rx="14" fill="#0E0E12" stroke="#3A3323" stroke-width="1.35"/>
-    <rect x="18" y="16" width="44" height="44" rx="10" fill="#1C1810" stroke="#C9A227" stroke-width="1.4"/>
-    <text x="40" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#E0B21F">Jv</text>
-    <text x="18" y="94" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#F7F4EC">Java</text>
+  <text x="90" y="145" font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="bold" fill="#F7F4EC">AI &amp; LLM</text>
+  <text x="42" y="188" font-family="Arial, Helvetica, sans-serif"
+        font-size="21" fill="#C9C3B6">
+    <tspan x="42">LLMs · RAG Pipelines · Embeddings · Semantic Search</tspan>
+    <tspan x="42" dy="30">Prompt Engineering · AI Agents · Tool Calling · Qdrant</tspan>
+    <tspan x="42" dy="30">Document Ingestion · Text Chunking · Safety Guardrails</tspan>
+  </text>
+
+  <!-- Backend -->
+  <g transform="translate(742,119)" stroke="#E0B21F" stroke-width="2.6"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="31" height="12" rx="3"/>
+    <rect x="2" y="22" width="31" height="12" rx="3"/>
+    <circle cx="9" cy="9" r="1.5" fill="#E0B21F" stroke="none"/>
+    <circle cx="9" cy="28" r="1.5" fill="#E0B21F" stroke="none"/>
   </g>
-  <g transform="translate(410, 130)">
-    <rect x="5" y="5" width="166" height="122" rx="14" fill="#09090B" stroke="#8A6D1D" stroke-width="1"/>
-    <rect x="0" y="0" width="166" height="122" rx="14" fill="#0E0E12" stroke="#3A3323" stroke-width="1.35"/>
-    <rect x="18" y="16" width="44" height="44" rx="10" fill="#1C1810" stroke="#C9A227" stroke-width="1.4"/>
-    <text x="40" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#E0B21F">C</text>
-    <text x="18" y="94" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#F7F4EC">C</text>
+  <text x="788" y="145" font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="bold" fill="#F7F4EC">Backend</text>
+  <text x="742" y="188" font-family="Arial, Helvetica, sans-serif"
+        font-size="21" fill="#C9C3B6">
+    <tspan x="742">Spring Boot · FastAPI · Node.js · REST APIs</tspan>
+    <tspan x="742" dy="30">Microservices · WebSockets · Async Programming</tspan>
+  </text>
+
+  <!-- Languages -->
+  <g transform="translate(44,299)" stroke="#E0B21F" stroke-width="2.8"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 5 L3 17 L13 29 M25 5 L35 17 L25 29 M22 3 L16 31"/>
   </g>
-  <g transform="translate(594, 130)">
-    <rect x="5" y="5" width="166" height="122" rx="14" fill="#09090B" stroke="#8A6D1D" stroke-width="1"/>
-    <rect x="0" y="0" width="166" height="122" rx="14" fill="#0E0E12" stroke="#3A3323" stroke-width="1.35"/>
-    <rect x="18" y="16" width="44" height="44" rx="10" fill="#1C1810" stroke="#C9A227" stroke-width="1.4"/>
-    <text x="40" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="bold" fill="#E0B21F">C++</text>
-    <text x="18" y="94" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#F7F4EC">C++</text>
+  <text x="90" y="325" font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="bold" fill="#F7F4EC">Languages</text>
+  <text x="42" y="368" font-family="Arial, Helvetica, sans-serif"
+        font-size="21" fill="#C9C3B6">
+    <tspan x="42">Python · Java · C · C++ · Dart</tspan>
+    <tspan x="42" dy="30">JavaScript · Kotlin</tspan>
+  </text>
+
+  <!-- Databases -->
+  <g transform="translate(742,299)" stroke="#E0B21F" stroke-width="2.6"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="17" cy="7" rx="13" ry="5"/>
+    <path d="M4 7 V29 C4 35 30 35 30 29 V7 M4 18 C4 24 30 24 30 18"/>
   </g>
+  <text x="788" y="325" font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="bold" fill="#F7F4EC">Databases</text>
+  <text x="742" y="368" font-family="Arial, Helvetica, sans-serif"
+        font-size="21" fill="#C9C3B6">
+    <tspan x="742">PostgreSQL · MySQL · MongoDB · SQLite</tspan>
+    <tspan x="742" dy="30">Supabase · Firebase · Qdrant</tspan>
+  </text>
 
-  <line x1="802" y1="86" x2="802" y2="256" stroke="#2A251B" stroke-width="1.2"/>
-  <text x="832" y="108" font-family="Arial, Helvetica, sans-serif" font-size="19.5" font-weight="bold" fill="#F7F4EC">Learning</text>
-  <text x="932" y="108" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="normal" fill="#9E9789">Active study areas</text>
-
-  <g transform="translate(832, 130)">
-    <rect x="0" y="0" width="252" height="56" rx="11" fill="#0E0E12" stroke="#332D20" stroke-width="1.2"/>
-    <polygon points="22,22 30,28 22,34 14,28" fill="#E0B21F"/>
-    <text x="44" y="34" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="bold" fill="#EDE7DA">LLMs &amp; RAG</text>
-
-    <rect x="266" y="0" width="252" height="56" rx="11" fill="#0E0E12" stroke="#332D20" stroke-width="1.2"/>
-    <polygon points="288,22 296,28 288,34 280,28" fill="#E0B21F"/>
-    <text x="310" y="34" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="bold" fill="#EDE7DA">Neural Networks</text>
-
-    <rect x="0" y="68" width="252" height="56" rx="11" fill="#0E0E12" stroke="#332D20" stroke-width="1.2"/>
-    <polygon points="22,90 30,96 22,102 14,96" fill="#C9A227"/>
-    <text x="44" y="102" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="bold" fill="#EDE7DA">Control &amp; Sensors</text>
-
-    <rect x="266" y="68" width="252" height="56" rx="11" fill="#0E0E12" stroke="#332D20" stroke-width="1.2"/>
-    <polygon points="288,90 296,96 288,102 280,96" fill="#C9A227"/>
-    <text x="310" y="102" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="bold" fill="#EDE7DA">Computer Vision</text>
+  <!-- DevOps & Tools -->
+  <g transform="translate(44,479)" stroke="#E0B21F" stroke-width="2.6"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 27 H28 C37 27 38 16 30 13 C28 4 14 3 10 13 C1 12 0 26 8 27Z"/>
   </g>
+  <text x="90" y="505" font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="bold" fill="#F7F4EC">DevOps &amp; Tools</text>
+  <text x="42" y="548" font-family="Arial, Helvetica, sans-serif"
+        font-size="21" fill="#C9C3B6">
+    <tspan x="42">Docker · Docker Compose · AWS · Linux · Git</tspan>
+    <tspan x="42" dy="30">GitHub · Postman · Swagger / OpenAPI</tspan>
+  </text>
+
+  <!-- Familiar With -->
+  <g transform="translate(742,479)" stroke="#E0B21F" stroke-width="2.6"
+     fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 9 H31 L26 3 H8Z M3 17 H31 M3 25 H31"/>
+  </g>
+  <text x="788" y="505" font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="bold" fill="#F7F4EC">Familiar With</text>
+  <text x="742" y="548" font-family="Arial, Helvetica, sans-serif"
+        font-size="21" fill="#C9C3B6">
+    <tspan x="742">LangChain · LlamaIndex · PyTorch · TensorFlow</tspan>
+    <tspan x="742" dy="30">Scikit-learn · OpenCV · YOLO · Flutter</tspan>
+  </text>
 </svg>

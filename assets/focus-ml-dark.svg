@@ -1,26 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 264" width="1400" height="264" role="img" aria-labelledby="foc-ml-d-t">
-  <title id="foc-ml-d-t">Focus Area 02: Machine Learning — neural networks, supervised learning, evaluation</title>
-  <rect x="12" y="12" width="1380" height="244" rx="20" fill="#09090B" stroke="#8A6D1D" stroke-width="1.1" opacity="0.62"/>
-  <rect x="2" y="2" width="1380" height="244" rx="20" fill="#141418" stroke="#383122" stroke-width="1.4"/>
-  <line x1="42" y1="2" x2="176" y2="2" stroke="#E0B21F" stroke-width="3"/>
-  <g transform="translate(42, 34)">
-    <rect x="0" y="0" width="56" height="56" rx="13" fill="#0B0B0D" stroke="#C9A227" stroke-width="1.5"/>
-    <circle cx="16" cy="19" r="3.8" fill="#C9A227"/>
-    <circle cx="16" cy="37" r="3.8" fill="#C9A227"/>
-    <circle cx="40" cy="28" r="4.2" fill="#E0B21F"/>
-    <line x1="19.5" y1="19" x2="36.5" y2="28" stroke="#C9A227" stroke-width="1.7"/>
-    <line x1="19.5" y1="37" x2="36.5" y2="28" stroke="#C9A227" stroke-width="1.7"/>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1400 320" width="100%" height="320"
+     role="img" aria-label="Focus Area 02: Machine Learning">
+
+  <title>Focus Area 02: Machine Learning</title>
+
+  <rect x="2" y="2" width="1396" height="316" rx="20"
+        fill="#141418" stroke="#383122" stroke-width="1.4"/>
+  <rect x="12" y="12" width="1376" height="296" rx="16"
+        fill="none" stroke="#8A6D1D" stroke-width="1.1" opacity="0.62"/>
+  <line x1="42" y1="2" x2="176" y2="2"
+        stroke="#E0B21F" stroke-width="3"/>
+
+  <!-- Neural network icon -->
+  <g transform="translate(42,34)">
+    <rect width="64" height="64" rx="14"
+          fill="#0B0B0D" stroke="#C9A227" stroke-width="1.5"/>
+
+    <g fill="none" stroke="#C9A227" stroke-width="2">
+      <line x1="19" y1="20" x2="45" y2="32"/>
+      <line x1="19" y1="44" x2="45" y2="32"/>
+      <line x1="19" y1="20" x2="19" y2="44"/>
+    </g>
+
+    <circle cx="17" cy="20" r="5" fill="#C9A227"/>
+    <circle cx="17" cy="44" r="5" fill="#C9A227"/>
+    <circle cx="47" cy="32" r="6" fill="#E0B21F"/>
   </g>
-  <text x="116" y="60" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="bold" letter-spacing="-0.4" fill="#F7F4EC">Machine Learning</text>
-  
-  <text x="116" y="87" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" letter-spacing="1.8" fill="#E0B21F">FOCUS AREA 02</text>
-  <text x="42" y="136" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" fill="#DFDAD0">Building intuition for model architectures, feature representation, and rigorous quantitative evaluation on real datasets.</text>
-  <g transform="translate(42, 174)">
-    <rect x="0" y="0" width="190" height="42" rx="9" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <text x="95.0" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#E0B21F">Neural Networks</text>
-<rect x="202" y="0" width="218" height="42" rx="9" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <text x="311.0" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#E0B21F">Supervised Learning</text>
-<rect x="432" y="0" width="138" height="42" rx="9" fill="#0B0B0D" stroke="#363022" stroke-width="1.2"/>
-    <text x="501.0" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="bold" fill="#E0B21F">Evaluation</text>
+
+  <!-- Heading -->
+  <text x="126" y="64" font-family="Arial, Helvetica, sans-serif"
+        font-size="36" font-weight="bold" letter-spacing="-0.5"
+        fill="#F7F4EC">Machine Learning</text>
+
+  <text x="126" y="98" font-family="Arial, Helvetica, sans-serif"
+        font-size="19" font-weight="bold" letter-spacing="2"
+        fill="#E0B21F">FOCUS AREA 02</text>
+
+  <!-- Description -->
+  <g font-family="Arial, Helvetica, sans-serif"
+     font-size="25" fill="#DFDAD0">
+    <text x="42" y="153">
+      Building intuition for model architectures, feature representation,
+    </text>
+    <text x="42" y="184">
+      and rigorous quantitative evaluation on real datasets.
+    </text>
+  </g>
+
+  <!-- Skill tags -->
+  <g transform="translate(42,220)"
+     font-family="Arial, Helvetica, sans-serif"
+     font-size="21" font-weight="bold" fill="#E0B21F">
+
+    <rect width="250" height="58" rx="11"
+          fill="#0B0B0D" stroke="#363022" stroke-width="1.4"/>
+    <text x="125" y="37" text-anchor="middle">Neural Networks</text>
+
+    <rect x="266" width="290" height="58" rx="11"
+          fill="#0B0B0D" stroke="#363022" stroke-width="1.4"/>
+    <text x="411" y="37" text-anchor="middle">Supervised Learning</text>
+
+    <rect x="572" width="200" height="58" rx="11"
+          fill="#0B0B0D" stroke="#363022" stroke-width="1.4"/>
+    <text x="672" y="37" text-anchor="middle">Evaluation</text>
   </g>
 </svg>
