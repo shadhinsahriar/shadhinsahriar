@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 44" width="152" height="44" role="img" aria-labelledby="l-instagram-l">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 54" width="218" height="54" role="img" aria-labelledby="l-instagram-l">
   <title id="l-instagram-l">Instagram</title>
-  <rect x="4" y="4" width="146" height="38" rx="19" fill="#EFECE3" stroke="#C9A227" stroke-width="0.9"/>
-  <rect x="1" y="1" width="146" height="38" rx="19" fill="#F7F6F2" stroke="#C9A227" stroke-width="1.2"/>
-  <polygon points="21,15 26,20 21,25 16,20" fill="#8A6D1D"/>
-  <text x="36" y="24.5" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15130D">Instagram</text>
-  <text x="120" y="24.5" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#8A6D1D">↗</text>
+  <rect x="5" y="5" width="211" height="46" rx="23" fill="#EFECE3" stroke="#8A6D1D" stroke-width="1.1"/>
+  <rect x="1" y="1" width="211" height="46" rx="23" fill="#F7F6F2" stroke="#C9A227" stroke-width="1.4"/>
+  <polygon points="26,18 32,24 26,30 20,24" fill="#8A6D1D"/>
+  <text x="44" y="29.5" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#15130D">Instagram</text>
+  <text x="184" y="29.5" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#8A6D1D">↗</text>
 </svg>
