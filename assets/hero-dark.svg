@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="hero-dark-title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="hero-dark-title">
   <title id="hero-dark-title">Shadhin — Sahriar Ekhlas | Artificial Intelligence, Machine Learning &amp; Robotics</title>
   <defs>
     <linearGradient id="gold-stroke-d" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -57,7 +57,7 @@
     <rect x="246" y="0" width="114" height="28" rx="6" fill="#141418" stroke="#2B261B" stroke-width="1"/>
     <text x="261" y="18" class="t-sans" font-size="12" font-weight="500" fill="#D4CFC4">Bangladesh</text>
   </g>
-  <g transform="translate(765, 168)">
+  <g transform="translate(760, 174) scale(1.42)">
     <line x1="0" y1="-98" x2="0" y2="78" stroke="#8A6D1D" stroke-width="1" stroke-dasharray="3 4" opacity="0.55"/>
     <g class="plate-1">
       <polygon points="0,-16 128,36 0,88 -128,36" fill="url(#plate-fill-d)" stroke="#8A6D1D" stroke-width="1.2"/>

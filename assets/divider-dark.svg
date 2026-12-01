@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 28" width="1000" height="28" role="img" aria-labelledby="div-dark-title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 28" role="img" aria-labelledby="div-dark-title">
   <title id="div-dark-title">Section Divider</title>
   <line x1="0" y1="14" x2="466" y2="14" stroke="#26231C" stroke-width="1"/>
   <line x1="534" y1="14" x2="1000" y2="14" stroke="#26231C" stroke-width="1"/>

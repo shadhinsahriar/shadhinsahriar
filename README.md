@@ -4,13 +4,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" alt="Shadhin — Sahriar Ekhlas, Artificial Intelligence, Machine Learning and Robotics" width="900">
+  <img src="./assets/hero-dark.svg" alt="Shadhin — Sahriar Ekhlas, Artificial Intelligence, Machine Learning and Robotics" width="100%">
 </picture>
 
 <br><br>
 
 <!-- ABOUT -->
-<table width="900" border="0" cellspacing="0" cellpadding="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="left">
       <p>
@@ -26,38 +26,46 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-  <img src="./assets/divider-dark.svg" alt="" width="900">
+  <img src="./assets/divider-dark.svg" alt="" width="100%">
 </picture>
 
 <br>
 
 <!-- FOCUS AREAS -->
-<div>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ai-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ai-light.svg">
-    <img src="./assets/focus-ai-dark.svg" alt="Focus Area: Artificial Intelligence — LLMs, RAG, embeddings, AI safety" width="442">
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ml-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ml-light.svg">
-    <img src="./assets/focus-ml-dark.svg" alt="Focus Area: Machine Learning — neural networks, supervised learning, evaluation" width="442">
-  </picture>
-</div>
-<div>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-robotics-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-robotics-light.svg">
-    <img src="./assets/focus-robotics-dark.svg" alt="Focus Area: Robotics (Exploring) — sensors, control systems, embedded, computer vision" width="442">
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-prog-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-prog-light.svg">
-    <img src="./assets/focus-prog-dark.svg" alt="Focus Area: Programming and Problem Solving — LeetCode, Codeforces, algorithms" width="442">
-  </picture>
-</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="6">
+  <tr>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ai-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ai-light.svg">
+        <img src="./assets/focus-ai-dark.svg" alt="Focus Area: Artificial Intelligence — LLMs, RAG, embeddings, AI safety" width="100%">
+      </picture>
+    </td>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ml-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ml-light.svg">
+        <img src="./assets/focus-ml-dark.svg" alt="Focus Area: Machine Learning — neural networks, supervised learning, evaluation" width="100%">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-robotics-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/focus-robotics-light.svg">
+        <img src="./assets/focus-robotics-dark.svg" alt="Focus Area: Robotics (Exploring) — sensors, control systems, embedded, computer vision" width="100%">
+      </picture>
+    </td>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-prog-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/focus-prog-light.svg">
+        <img src="./assets/focus-prog-dark.svg" alt="Focus Area: Programming and Problem Solving — LeetCode, Codeforces, algorithms" width="100%">
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -65,7 +73,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-  <img src="./assets/divider-dark.svg" alt="" width="900">
+  <img src="./assets/divider-dark.svg" alt="" width="100%">
 </picture>
 
 <br>
@@ -74,7 +82,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/toolbox-light.svg">
-  <img src="./assets/toolbox-dark.svg" alt="Toolbox: Languages Python, Java, C, C++ and topics currently learning" width="900">
+  <img src="./assets/toolbox-dark.svg" alt="Toolbox: Languages Python, Java, C, C++ and topics currently learning" width="100%">
 </picture>
 
 <br>
@@ -84,7 +92,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-pustibondhu-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/project-pustibondhu-light.svg">
-    <img src="./assets/project-pustibondhu-dark.svg" alt="Project: PustiBondhu AI — Health and nutrition AI system architecture" width="900">
+    <img src="./assets/project-pustibondhu-dark.svg" alt="Project: PustiBondhu AI — Health and nutrition AI system architecture" width="100%">
   </picture>
 </a>
 
@@ -94,7 +102,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/currently-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/currently-light.svg">
-  <img src="./assets/currently-dark.svg" alt="Currently learning, exploring, and practising" width="900">
+  <img src="./assets/currently-dark.svg" alt="Currently learning, exploring, and practising" width="100%">
 </picture>
 
 <br>
@@ -103,7 +111,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-  <img src="./assets/divider-dark.svg" alt="" width="900">
+  <img src="./assets/divider-dark.svg" alt="" width="100%">
 </picture>
 
 <br>
@@ -114,7 +122,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg">
-      <img src="./assets/link-github-dark.svg" alt="GitHub" width="136">
+      <img src="./assets/link-github-dark.svg" alt="GitHub" width="150">
     </picture>
   </a>
   &nbsp;
@@ -122,7 +130,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg">
-      <img src="./assets/link-linkedin-dark.svg" alt="LinkedIn" width="144">
+      <img src="./assets/link-linkedin-dark.svg" alt="LinkedIn" width="158">
     </picture>
   </a>
   &nbsp;
@@ -131,7 +139,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg">
-      <img src="./assets/link-portfolio-dark.svg" alt="Portfolio" width="144">
+      <img src="./assets/link-portfolio-dark.svg" alt="Portfolio" width="158">
     </picture>
   </a>
   &nbsp;
@@ -139,7 +147,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-codeforces-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-codeforces-light.svg">
-      <img src="./assets/link-codeforces-dark.svg" alt="Codeforces" width="160">
+      <img src="./assets/link-codeforces-dark.svg" alt="Codeforces" width="176">
     </picture>
   </a>
   &nbsp;
@@ -147,7 +155,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-leetcode-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-leetcode-light.svg">
-      <img src="./assets/link-leetcode-dark.svg" alt="LeetCode" width="146">
+      <img src="./assets/link-leetcode-dark.svg" alt="LeetCode" width="160">
     </picture>
   </a>
   &nbsp;
@@ -155,7 +163,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-instagram-light.svg">
-      <img src="./assets/link-instagram-dark.svg" alt="Instagram" width="152">
+      <img src="./assets/link-instagram-dark.svg" alt="Instagram" width="168">
     </picture>
   </a>
   &nbsp;
@@ -163,7 +171,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-facebook-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-facebook-light.svg">
-      <img src="./assets/link-facebook-dark.svg" alt="Facebook" width="148">
+      <img src="./assets/link-facebook-dark.svg" alt="Facebook" width="162">
     </picture>
   </a>
   <!-- [ADD_LATER] Uncomment any slot below and paste your URL:
@@ -178,7 +186,7 @@
 <br><br>
 
 <!-- FOOTER -->
-<table width="900" border="0" cellspacing="0" cellpadding="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td height="1" bgcolor="#C9A227"></td>
   </tr>
