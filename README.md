@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 <!-- HERO BANNER -->
@@ -128,4 +127,3 @@
 </picture>
 
 </div>
-```
