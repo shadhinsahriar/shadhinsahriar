@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 196" width="1400" height="196" role="img" aria-labelledby="about-d-t">
+  <title id="about-d-t">About Shadhin — Sahriar Ekhlas</title>
+  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
+  <rect x="12" y="12" width="1380" height="176" rx="20" fill="#09090B" stroke="#8A6D1D" stroke-width="1.1" opacity="0.6"/>
+  <rect x="2" y="2" width="1380" height="176" rx="20" fill="#141418" stroke="#383122" stroke-width="1.4"/>
+  <line x1="42" y1="2" x2="180" y2="2" stroke="#E0B21F" stroke-width="3"/>
+
+  <text x="42" y="42" class="t-sans" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#E0B21F">ABOUT  •  BACKGROUND &amp; DIRECTION</text>
+  <text x="42" y="76" class="t-sans" font-size="17.5" font-weight="500" fill="#E5E0D5">Hi, I'm Shadhin (Sahriar Ekhlas), a Computer Science student at Daffodil International University in Bangladesh.</text>
+  <text x="42" y="104" class="t-sans" font-size="17.5" font-weight="500" fill="#E5E0D5">I'm working toward a career in Artificial Intelligence, Machine Learning, and Robotics—drawn to how software systems</text>
+  <text x="42" y="132" class="t-sans" font-size="17.5" font-weight="500" fill="#E5E0D5">learn from data, reason over context, and eventually interact with the physical world through sensing and control.</text>
+  <text x="42" y="158" class="t-sans" font-size="16" font-weight="500" fill="#9E9789">Right now, I spend my time strengthening fundamentals in algorithms, experimenting with LLMs, and exploring hardware.</text>
+
+  <!-- Right Side Structured Context Panel -->
+  <g transform="translate(996, 26)">
+    <rect x="0" y="0" width="360" height="128" rx="14" fill="#0D0D10" stroke="#2A251B" stroke-width="1.2"/>
+    <text x="20" y="28" class="t-sans" font-size="11.5" font-weight="800" letter-spacing="1.6" fill="#E0B21F">ACADEMIC &amp; BUILD SNAPSHOT</text>
+    <line x1="20" y1="40" x2="340" y2="40" stroke="#2A251B" stroke-width="1"/>
+
+    <text x="20" y="64" class="t-sans" font-size="12" font-weight="600" fill="#9E9789">University</text>
+    <text x="340" y="64" text-anchor="end" class="t-sans" font-size="13.5" font-weight="700" fill="#F5F2EA">Daffodil Int. University</text>
+
+    <text x="20" y="88" class="t-sans" font-size="12" font-weight="600" fill="#9E9789">Core Domains</text>
+    <text x="340" y="88" text-anchor="end" class="t-sans" font-size="13.5" font-weight="700" fill="#F5F2EA">AI • ML • Robotics</text>
+
+    <text x="20" y="112" class="t-sans" font-size="12" font-weight="600" fill="#9E9789">Workflow</text>
+    <text x="340" y="112" text-anchor="end" class="t-sans" font-size="13.5" font-weight="700" fill="#E0B21F">Build • Measure • Iterate</text>
+  </g>
+</svg>

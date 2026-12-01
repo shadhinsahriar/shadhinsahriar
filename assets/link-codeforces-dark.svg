@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 54" width="228" height="54" role="img" aria-labelledby="l-codeforces-d">
-  <title id="l-codeforces-d">Codeforces</title>
-  <rect x="5" y="5" width="221" height="46" rx="23" fill="#0B0B0D" stroke="#8A6D1D" stroke-width="1.1"/>
-  <rect x="1" y="1" width="221" height="46" rx="23" fill="#141418" stroke="#C9A227" stroke-width="1.4"/>
-  <polygon points="26,18 32,24 26,30 20,24" fill="#E0B21F"/>
-  <text x="44" y="29.5" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F5F2EA">Codeforces</text>
-  <text x="194" y="29.5" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#C9A227">↗</text>
-</svg>

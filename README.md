@@ -4,21 +4,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" alt="Shadhin — Sahriar Ekhlas, Artificial Intelligence, Machine Learning and Robotics" width="1200">
+  <img src="./assets/hero-dark.svg" alt="Shadhin — Sahriar Ekhlas, Artificial Intelligence, Machine Learning and Robotics" style="width: 100%; max-width: 100%; display: block;">
 </picture>
 
-<br><br>
+<br>
 
 <!-- ABOUT -->
-<table width="1200" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td align="left">
-      <p>
-        Hi, I'm <strong>Shadhin</strong> (Sahriar Ekhlas), a Computer Science student at Daffodil International University in Bangladesh. I'm working toward a career in Artificial Intelligence, Machine Learning, and Robotics—drawn to how software systems learn from data, reason over context, and eventually interact with the physical world. Right now, I spend my time strengthening my fundamentals in algorithms, experimenting with language models, and slowly exploring hardware and control systems.
-      </p>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+  <img src="./assets/about-dark.svg" alt="About Shadhin — Computer Science student at Daffodil International University in Bangladesh" style="width: 100%; max-width: 100%; display: block;">
+</picture>
 
 <br>
 
@@ -26,39 +22,44 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-  <img src="./assets/divider-dark.svg" alt="" width="1200">
+  <img src="./assets/divider-dark.svg" alt="" style="width: 100%; max-width: 100%; display: block;">
 </picture>
 
 <br>
 
-<!-- FOCUS AREAS -->
-<div>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ai-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ai-light.svg">
-    <img src="./assets/focus-ai-dark.svg" alt="Focus Area: Artificial Intelligence — LLMs, RAG, embeddings, AI safety" width="590">
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ml-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ml-light.svg">
-    <img src="./assets/focus-ml-dark.svg" alt="Focus Area: Machine Learning — neural networks, supervised learning, evaluation" width="590">
-  </picture>
-</div>
+<!-- FOCUS AREA 01: ARTIFICIAL INTELLIGENCE (FULL WIDTH) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ai-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ai-light.svg">
+  <img src="./assets/focus-ai-dark.svg" alt="Focus Area 01: Artificial Intelligence — LLMs, RAG, embeddings, AI safety" style="width: 100%; max-width: 100%; display: block;">
+</picture>
+
 <br>
-<div>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-robotics-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-robotics-light.svg">
-    <img src="./assets/focus-robotics-dark.svg" alt="Focus Area: Robotics (Exploring) — sensors, control systems, embedded, computer vision" width="590">
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-prog-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-prog-light.svg">
-    <img src="./assets/focus-prog-dark.svg" alt="Focus Area: Programming and Problem Solving — LeetCode, Codeforces, algorithms" width="590">
-  </picture>
-</div>
+
+<!-- FOCUS AREA 02: MACHINE LEARNING (FULL WIDTH) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ml-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ml-light.svg">
+  <img src="./assets/focus-ml-dark.svg" alt="Focus Area 02: Machine Learning — neural networks, supervised learning, evaluation" style="width: 100%; max-width: 100%; display: block;">
+</picture>
+
+<br>
+
+<!-- FOCUS AREA 03: ROBOTICS (FULL WIDTH) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-robotics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-robotics-light.svg">
+  <img src="./assets/focus-robotics-dark.svg" alt="Focus Area 03: Robotics (Exploring) — sensors, control systems, embedded, computer vision" style="width: 100%; max-width: 100%; display: block;">
+</picture>
+
+<br>
+
+<!-- FOCUS AREA 04: PROGRAMMING & PROBLEM SOLVING (FULL WIDTH) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-prog-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-prog-light.svg">
+  <img src="./assets/focus-prog-dark.svg" alt="Focus Area 04: Programming and Problem Solving — LeetCode, Codeforces, algorithms" style="width: 100%; max-width: 100%; display: block;">
+</picture>
 
 <br>
 
@@ -66,36 +67,36 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-  <img src="./assets/divider-dark.svg" alt="" width="1200">
+  <img src="./assets/divider-dark.svg" alt="" style="width: 100%; max-width: 100%; display: block;">
 </picture>
 
 <br>
 
-<!-- TOOLBOX -->
+<!-- TOOLBOX & STACK (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/toolbox-light.svg">
-  <img src="./assets/toolbox-dark.svg" alt="Toolbox: Languages Python, Java, C, C++ and topics currently learning" width="1200">
+  <img src="./assets/toolbox-dark.svg" alt="Toolbox: Languages Python, Java, C, C++ and active learning tracks" style="width: 100%; max-width: 100%; display: block;">
 </picture>
 
-<br><br>
+<br>
 
-<!-- FEATURED PROJECT -->
+<!-- FEATURED PROJECT: PUSTIBONDHU AI (FULL WIDTH) -->
 <a href="https://github.com/shadhinsahriar/PustiBondhu-ai">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-pustibondhu-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/project-pustibondhu-light.svg">
-    <img src="./assets/project-pustibondhu-dark.svg" alt="Project: PustiBondhu AI — Health and nutrition AI system architecture" width="1200">
+    <img src="./assets/project-pustibondhu-dark.svg" alt="Project: PustiBondhu AI — Health and nutrition AI system architecture" style="width: 100%; max-width: 100%; display: block;">
   </picture>
 </a>
 
-<br><br>
+<br>
 
-<!-- CURRENTLY -->
+<!-- CURRENTLY (FULL WIDTH) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/currently-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/currently-light.svg">
-  <img src="./assets/currently-dark.svg" alt="Currently learning, exploring, and practising" width="1200">
+  <img src="./assets/currently-dark.svg" alt="Currently learning, exploring, and practising" style="width: 100%; max-width: 100%; display: block;">
 </picture>
 
 <br>
@@ -104,90 +105,44 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-  <img src="./assets/divider-dark.svg" alt="" width="1200">
+  <img src="./assets/divider-dark.svg" alt="" style="width: 100%; max-width: 100%; display: block;">
 </picture>
 
 <br>
 
-<!-- FIND ME -->
-<div>
-  <a href="https://github.com/shadhinsahriar">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg">
-      <img src="./assets/link-github-dark.svg" alt="GitHub" width="164">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/shadhinsahriar/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg">
-      <img src="./assets/link-linkedin-dark.svg" alt="LinkedIn" width="174">
-    </picture>
-  </a>
-  &nbsp;
+<!-- FIND ME & SOCIALS CARD (FULL WIDTH) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/socials-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/socials-light.svg">
+  <img src="./assets/socials-dark.svg" alt="Connect with Shadhin across GitHub, LinkedIn, Portfolio, Codeforces, LeetCode, Instagram, and Facebook" style="width: 100%; max-width: 100%; display: block;">
+</picture>
+
+<br>
+
+<!-- INTERACTIVE CLICKABLE LINK BAR -->
+<p>
+  <a href="https://github.com/shadhinsahriar"><strong>GitHub</strong></a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/shadhinsahriar/"><strong>LinkedIn</strong></a> &nbsp;•&nbsp;
   <!-- [PORTFOLIO_URL] Replace href below if your portfolio URL changes -->
-  <a href="https://shadhinsahriar.github.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg">
-      <img src="./assets/link-portfolio-dark.svg" alt="Portfolio" width="174">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/shadhinsahriar">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-codeforces-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-codeforces-light.svg">
-      <img src="./assets/link-codeforces-dark.svg" alt="Codeforces" width="194">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/shadhinsahriar/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-leetcode-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-leetcode-light.svg">
-      <img src="./assets/link-leetcode-dark.svg" alt="LeetCode" width="176">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/shadhinsahriar">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-instagram-light.svg">
-      <img src="./assets/link-instagram-dark.svg" alt="Instagram" width="184">
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/shadhinsahriar">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-facebook-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-facebook-light.svg">
-      <img src="./assets/link-facebook-dark.svg" alt="Facebook" width="178">
-    </picture>
-  </a>
+  <a href="https://shadhinsahriar.github.io/"><strong>Portfolio</strong></a> &nbsp;•&nbsp;
+  <a href="https://codeforces.com/profile/shadhinsahriar"><strong>Codeforces</strong></a> &nbsp;•&nbsp;
+  <a href="https://leetcode.com/u/shadhinsahriar/"><strong>LeetCode</strong></a> &nbsp;•&nbsp;
+  <a href="https://www.instagram.com/shadhinsahriar"><strong>Instagram</strong></a> &nbsp;•&nbsp;
+  <a href="https://www.facebook.com/shadhinsahriar"><strong>Facebook</strong></a>
   <!-- [ADD_LATER] Uncomment any slot below and paste your URL:
-  &nbsp; <a href="https://www.reddit.com/user/YOUR_HANDLE">Reddit</a>
-  &nbsp; <a href="https://x.com/YOUR_HANDLE">X</a>
-  &nbsp; <a href="https://www.youtube.com/@YOUR_HANDLE">YouTube</a>
-  &nbsp; <a href="https://t.me/YOUR_HANDLE">Telegram</a>
-  &nbsp; <a href="https://discord.com/users/YOUR_ID">Discord</a>
+  &nbsp;•&nbsp; <a href="https://www.reddit.com/user/YOUR_HANDLE">Reddit</a>
+  &nbsp;•&nbsp; <a href="https://x.com/YOUR_HANDLE">X</a>
+  &nbsp;•&nbsp; <a href="https://www.youtube.com/@YOUR_HANDLE">YouTube</a>
+  &nbsp;•&nbsp; <a href="https://t.me/YOUR_HANDLE">Telegram</a>
+  &nbsp;•&nbsp; <a href="https://discord.com/users/YOUR_ID">Discord</a>
   -->
-</div>
+</p>
 
-<br><br>
-
-<!-- FOOTER -->
-<table width="1200" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td height="1" bgcolor="#C9A227"></td>
-  </tr>
-  <tr>
-    <td align="center" height="56">
-      <sub>Learning in public. Thanks for stopping by.</sub>
-    </td>
-  </tr>
-</table>
+<!-- FOOTER CARD (FULL WIDTH) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img src="./assets/footer-dark.svg" alt="Learning in public. Thanks for stopping by." style="width: 100%; max-width: 100%; display: block;">
+</picture>
 
 </div>
