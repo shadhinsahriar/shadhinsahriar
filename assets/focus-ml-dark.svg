@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 214" width="488" height="214" role="img" aria-labelledby="fml-d-title">
+  <title id="fml-d-title">Machine Learning — neural networks, supervised learning, evaluation</title>
+  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
+  <rect x="10" y="10" width="474" height="200" rx="14" fill="#0B0B0D" stroke="#8A6D1D" stroke-width="1" opacity="0.6"/>
+  <rect x="4" y="4" width="474" height="200" rx="14" fill="#141418" stroke="#2D281D" stroke-width="1.2"/>
+  <line x1="28" y1="4" x2="108" y2="4" stroke="#C9A227" stroke-width="2"/>
+  <g transform="translate(28, 28)">
+    <rect x="0" y="0" width="38" height="38" rx="9" fill="#0B0B0D" stroke="#C9A227" stroke-width="1.2"/>
+    <circle cx="11" cy="13" r="2.2" fill="#C9A227"/>
+    <circle cx="11" cy="25" r="2.2" fill="#C9A227"/>
+    <circle cx="27" cy="19" r="2.5" fill="#E0B21F"/>
+    <line x1="13" y1="13" x2="25" y2="19" stroke="#C9A227" stroke-width="1.2"/>
+    <line x1="13" y1="25" x2="25" y2="19" stroke="#C9A227" stroke-width="1.2"/>
+  </g>
+  <text x="80" y="46" class="t-sans" font-size="18" font-weight="800" letter-spacing="-0.4" fill="#F5F2EA">Machine Learning</text>
+  <text x="80" y="64" class="t-sans" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#C9A227">FOCUS AREA 02</text>
+  <text x="28" y="96" class="t-sans" font-size="13.5" font-weight="500" fill="#C7C1B5">Building intuition for model architectures, feature representation,</text>
+  <text x="28" y="116" class="t-sans" font-size="13.5" font-weight="500" fill="#C7C1B5">and rigorous quantitative evaluation on real datasets.</text>
+  <g transform="translate(28, 146)">
+    <rect x="0" y="0" width="122" height="28" rx="6" fill="#0B0B0D" stroke="#363022" stroke-width="1"/>
+    <text x="61" y="18" text-anchor="middle" class="t-sans" font-size="11.5" font-weight="600" fill="#E0B21F">Neural Networks</text>
+    <rect x="130" y="0" width="144" height="28" rx="6" fill="#0B0B0D" stroke="#363022" stroke-width="1"/>
+    <text x="202" y="18" text-anchor="middle" class="t-sans" font-size="11.5" font-weight="600" fill="#E0B21F">Supervised Learning</text>
+    <rect x="282" y="0" width="84" height="28" rx="6" fill="#0B0B0D" stroke="#363022" stroke-width="1"/>
+    <text x="324" y="18" text-anchor="middle" class="t-sans" font-size="11.5" font-weight="600" fill="#E0B21F">Evaluation</text>
+  </g>
+</svg>

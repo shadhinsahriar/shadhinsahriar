@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 214" width="488" height="214" role="img" aria-labelledby="fai-d-title">
+  <title id="fai-d-title">Artificial Intelligence — LLMs, RAG, embeddings, AI safety</title>
+  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
+  <rect x="10" y="10" width="474" height="200" rx="14" fill="#0B0B0D" stroke="#8A6D1D" stroke-width="1" opacity="0.6"/>
+  <rect x="4" y="4" width="474" height="200" rx="14" fill="#141418" stroke="#2D281D" stroke-width="1.2"/>
+  <line x1="28" y1="4" x2="108" y2="4" stroke="#C9A227" stroke-width="2"/>
+  <g transform="translate(28, 28)">
+    <rect x="0" y="0" width="38" height="38" rx="9" fill="#0B0B0D" stroke="#C9A227" stroke-width="1.2"/>
+    <polygon points="19,9 29,14 19,19 9,14" fill="none" stroke="#E0B21F" stroke-width="1.4"/>
+    <polyline points="9,19 19,24 29,19" fill="none" stroke="#C9A227" stroke-width="1.4"/>
+    <polyline points="9,24 19,29 29,24" fill="none" stroke="#8A6D1D" stroke-width="1.4"/>
+  </g>
+  <text x="80" y="46" class="t-sans" font-size="18" font-weight="800" letter-spacing="-0.4" fill="#F5F2EA">Artificial Intelligence</text>
+  <text x="80" y="64" class="t-sans" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#C9A227">FOCUS AREA 01</text>
+  <text x="28" y="96" class="t-sans" font-size="13.5" font-weight="500" fill="#C7C1B5">Studying how language models retrieve, ground, and safely</text>
+  <text x="28" y="116" class="t-sans" font-size="13.5" font-weight="500" fill="#C7C1B5">reason over structured and unstructured knowledge.</text>
+  <g transform="translate(28, 146)">
+    <rect x="0" y="0" width="58" height="28" rx="6" fill="#0B0B0D" stroke="#363022" stroke-width="1"/>
+    <text x="29" y="18" text-anchor="middle" class="t-sans" font-size="11.5" font-weight="600" fill="#E0B21F">LLMs</text>
+    <rect x="66" y="0" width="54" height="28" rx="6" fill="#0B0B0D" stroke="#363022" stroke-width="1"/>
+    <text x="93" y="18" text-anchor="middle" class="t-sans" font-size="11.5" font-weight="600" fill="#E0B21F">RAG</text>
+    <rect x="128" y="0" width="96" height="28" rx="6" fill="#0B0B0D" stroke="#363022" stroke-width="1"/>
+    <text x="176" y="18" text-anchor="middle" class="t-sans" font-size="11.5" font-weight="600" fill="#E0B21F">Embeddings</text>
+    <rect x="232" y="0" width="78" height="28" rx="6" fill="#0B0B0D" stroke="#363022" stroke-width="1"/>
+    <text x="271" y="18" text-anchor="middle" class="t-sans" font-size="11.5" font-weight="600" fill="#E0B21F">AI Safety</text>
+  </g>
+</svg>

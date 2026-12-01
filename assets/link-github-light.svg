@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 44" width="136" height="44" role="img" aria-labelledby="l-github-l">
+  <title id="l-github-l">GitHub</title>
+  <rect x="4" y="4" width="130" height="38" rx="19" fill="#EFECE3" stroke="#C9A227" stroke-width="0.9"/>
+  <rect x="1" y="1" width="130" height="38" rx="19" fill="#F7F6F2" stroke="#C9A227" stroke-width="1.2"/>
+  <polygon points="21,15 26,20 21,25 16,20" fill="#8A6D1D"/>
+  <text x="36" y="24.5" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15130D">GitHub</text>
+  <text x="104" y="24.5" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#8A6D1D">↗</text>
+</svg>

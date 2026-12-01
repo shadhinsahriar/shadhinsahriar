@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 28" width="1000" height="28" role="img" aria-labelledby="div-light-title">
+  <title id="div-light-title">Section Divider</title>
+  <line x1="0" y1="14" x2="466" y2="14" stroke="#E5DFD0" stroke-width="1"/>
+  <line x1="534" y1="14" x2="1000" y2="14" stroke="#E5DFD0" stroke-width="1"/>
+  <rect x="484" y="11" width="32" height="10" rx="2" fill="#F7F6F2" stroke="#8A6D1D" stroke-width="1"/>
+  <rect x="481" y="7" width="32" height="10" rx="2" fill="#FFFFFF" stroke="#C9A227" stroke-width="1.2"/>
+</svg>

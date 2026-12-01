@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 228" width="1000" height="228" role="img" aria-labelledby="tb-l-title">
+  <title id="tb-l-title">Toolbox — Languages (Python, Java, C, C++) and Learning</title>
+  <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
+  <rect x="8" y="8" width="988" height="216" rx="16" fill="#EFECE3" stroke="#C9A227" stroke-width="1" opacity="0.6"/>
+  <rect x="2" y="2" width="988" height="216" rx="16" fill="#F7F6F2" stroke="#E0D8C5" stroke-width="1.2"/>
+  <text x="32" y="38" class="t-sans" font-size="11.5" font-weight="700" letter-spacing="2" fill="#8A6D1D">TOOLBOX &amp; STACK</text>
+  <line x1="32" y1="52" x2="960" y2="52" stroke="#E2DAC8" stroke-width="1"/>
+  <text x="32" y="80" class="t-sans" font-size="13" font-weight="700" letter-spacing="0.4" fill="#15130D">Languages</text>
+  <text x="114" y="80" class="t-sans" font-size="12" font-weight="500" fill="#6E685B">Comfortable working in</text>
+  <g transform="translate(32, 98)">
+    <rect x="4" y="4" width="122" height="92" rx="11" fill="#EBE6D9" stroke="#C9A227" stroke-width="0.9"/>
+    <rect x="0" y="0" width="122" height="92" rx="11" fill="#FFFFFF" stroke="#DCD3BE" stroke-width="1.1"/>
+    <rect x="14" y="14" width="32" height="32" rx="7" fill="#F6EED6" stroke="#C9A227" stroke-width="1.2"/>
+    <text x="30" y="35" text-anchor="middle" class="t-sans" font-size="14" font-weight="800" fill="#8A6D1D">Py</text>
+    <text x="14" y="68" class="t-sans" font-size="15" font-weight="700" fill="#15130D">Python</text>
+    <text x="14" y="83" class="t-sans" font-size="10.5" font-weight="500" fill="#6E685B">AI / ML &amp; Scripting</text>
+  </g>
+  <g transform="translate(168, 98)">
+    <rect x="4" y="4" width="122" height="92" rx="11" fill="#EBE6D9" stroke="#C9A227" stroke-width="0.9"/>
+    <rect x="0" y="0" width="122" height="92" rx="11" fill="#FFFFFF" stroke="#DCD3BE" stroke-width="1.1"/>
+    <rect x="14" y="14" width="32" height="32" rx="7" fill="#F6EED6" stroke="#C9A227" stroke-width="1.2"/>
+    <text x="30" y="35" text-anchor="middle" class="t-sans" font-size="14" font-weight="800" fill="#8A6D1D">Jv</text>
+    <text x="14" y="68" class="t-sans" font-size="15" font-weight="700" fill="#15130D">Java</text>
+    <text x="14" y="83" class="t-sans" font-size="10.5" font-weight="500" fill="#6E685B">Object-Oriented</text>
+  </g>
+  <g transform="translate(304, 98)">
+    <rect x="4" y="4" width="122" height="92" rx="11" fill="#EBE6D9" stroke="#C9A227" stroke-width="0.9"/>
+    <rect x="0" y="0" width="122" height="92" rx="11" fill="#FFFFFF" stroke="#DCD3BE" stroke-width="1.1"/>
+    <rect x="14" y="14" width="32" height="32" rx="7" fill="#F6EED6" stroke="#C9A227" stroke-width="1.2"/>
+    <text x="30" y="35" text-anchor="middle" class="t-sans" font-size="14" font-weight="800" fill="#8A6D1D">C</text>
+    <text x="14" y="68" class="t-sans" font-size="15" font-weight="700" fill="#15130D">C</text>
+    <text x="14" y="83" class="t-sans" font-size="10.5" font-weight="500" fill="#6E685B">Memory &amp; Embedded</text>
+  </g>
+  <g transform="translate(440, 98)">
+    <rect x="4" y="4" width="122" height="92" rx="11" fill="#EBE6D9" stroke="#C9A227" stroke-width="0.9"/>
+    <rect x="0" y="0" width="122" height="92" rx="11" fill="#FFFFFF" stroke="#DCD3BE" stroke-width="1.1"/>
+    <rect x="14" y="14" width="32" height="32" rx="7" fill="#F6EED6" stroke="#C9A227" stroke-width="1.2"/>
+    <text x="30" y="35" text-anchor="middle" class="t-sans" font-size="13" font-weight="800" fill="#8A6D1D">C++</text>
+    <text x="14" y="68" class="t-sans" font-size="15" font-weight="700" fill="#15130D">C++</text>
+    <text x="14" y="83" class="t-sans" font-size="10.5" font-weight="500" fill="#6E685B">Problem Solving</text>
+  </g>
+  <line x1="590" y1="68" x2="590" y2="196" stroke="#E2DAC8" stroke-width="1"/>
+  <text x="614" y="80" class="t-sans" font-size="13" font-weight="700" letter-spacing="0.4" fill="#15130D">Learning</text>
+  <text x="682" y="80" class="t-sans" font-size="12" font-weight="500" fill="#6E685B">Active study areas</text>
+  <g transform="translate(614, 98)">
+    <rect x="0" y="0" width="166" height="40" rx="9" fill="#FFFFFF" stroke="#DCD3BE" stroke-width="1"/>
+    <polygon points="16,14 23,18 16,22 9,18" fill="#C9A227"/>
+    <text x="32" y="24" class="t-sans" font-size="12.5" font-weight="600" fill="#231F16">LLMs &amp; RAG</text>
+    <rect x="178" y="0" width="168" height="40" rx="9" fill="#FFFFFF" stroke="#DCD3BE" stroke-width="1"/>
+    <polygon points="194,14 201,18 194,22 187,18" fill="#C9A227"/>
+    <text x="210" y="24" class="t-sans" font-size="12.5" font-weight="600" fill="#231F16">Neural Networks</text>
+    <rect x="0" y="52" width="166" height="40" rx="9" fill="#FFFFFF" stroke="#DCD3BE" stroke-width="1"/>
+    <polygon points="16,66 23,70 16,74 9,70" fill="#8A6D1D"/>
+    <text x="32" y="76" class="t-sans" font-size="12.5" font-weight="600" fill="#231F16">Control &amp; Sensors</text>
+    <rect x="178" y="52" width="168" height="40" rx="9" fill="#FFFFFF" stroke="#DCD3BE" stroke-width="1"/>
+    <polygon points="194,66 201,70 194,74 187,70" fill="#8A6D1D"/>
+    <text x="210" y="76" class="t-sans" font-size="12.5" font-weight="600" fill="#231F16">Computer Vision</text>
+  </g>
+</svg>

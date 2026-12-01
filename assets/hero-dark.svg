@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="hero-dark-title">
+  <title id="hero-dark-title">Shadhin — Sahriar Ekhlas | Artificial Intelligence, Machine Learning &amp; Robotics</title>
+  <defs>
+    <linearGradient id="gold-stroke-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0B21F" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#C9A227" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8A6D1D" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="plate-fill-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A191D"/>
+      <stop offset="100%" stop-color="#111114"/>
+    </linearGradient>
+    <radialGradient id="ambient-gold-d" cx="76%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#C9A227" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .plate-1 { animation: float1 7s ease-in-out infinite; }
+      .plate-2 { animation: float2 7s ease-in-out infinite; }
+      .plate-3 { animation: float3 7s ease-in-out infinite; }
+      .shimmer { animation: pulseGold 6s ease-in-out infinite; }
+      @keyframes float1 {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes float2 {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+      }
+      @keyframes float3 {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-12px); }
+      }
+      @keyframes pulseGold {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.95; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .plate-1, .plate-2, .plate-3, .shimmer { animation: none; }
+      }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="299" rx="18" fill="#0B0B0D" stroke="#26231C" stroke-width="1"/>
+  <rect x="1" y="1" width="998" height="298" rx="17.5" fill="url(#ambient-gold-d)"/>
+  <line x1="56" y1="48" x2="112" y2="48" stroke="#C9A227" stroke-width="1.5"/>
+  <circle cx="122" cy="48" r="2" fill="#E0B21F" class="shimmer"/>
+  <text x="56" y="74" class="t-sans" font-size="13" font-weight="600" letter-spacing="2.4" fill="#C9A227">SAHRIAR EKHLAS</text>
+  <text x="53" y="158" class="t-sans" font-size="82" font-weight="800" letter-spacing="-3.2" fill="#F5F2EA">Shadhin</text>
+  <text x="56" y="198" class="t-sans" font-size="18" font-weight="500" letter-spacing="-0.2" fill="#B8B2A6">
+    Exploring Artificial Intelligence, Machine Learning &amp; Robotics
+  </text>
+  <g transform="translate(56, 234)">
+    <rect x="0" y="0" width="234" height="28" rx="6" fill="#141418" stroke="#2B261B" stroke-width="1"/>
+    <circle cx="14" cy="14" r="3" fill="#E0B21F"/>
+    <text x="26" y="18" class="t-sans" font-size="12" font-weight="500" fill="#D4CFC4">CS @ Daffodil International University</text>
+    <rect x="246" y="0" width="114" height="28" rx="6" fill="#141418" stroke="#2B261B" stroke-width="1"/>
+    <text x="261" y="18" class="t-sans" font-size="12" font-weight="500" fill="#D4CFC4">Bangladesh</text>
+  </g>
+  <g transform="translate(765, 168)">
+    <line x1="0" y1="-98" x2="0" y2="78" stroke="#8A6D1D" stroke-width="1" stroke-dasharray="3 4" opacity="0.55"/>
+    <g class="plate-1">
+      <polygon points="0,-16 128,36 0,88 -128,36" fill="url(#plate-fill-d)" stroke="#8A6D1D" stroke-width="1.2"/>
+      <polygon points="0,-16 128,36 0,88 -128,36" fill="none" stroke="#C9A227" stroke-width="0.6" opacity="0.4"/>
+      <text x="-82" y="42" class="t-sans" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#8A6D1D" transform="rotate(22 -82 42)">SYSTEMS</text>
+    </g>
+    <g class="plate-2">
+      <polygon points="0,-54 128,-2 0,50 -128,-2" fill="url(#plate-fill-d)" stroke="#C9A227" stroke-width="1.3"/>
+      <line x1="-56" y1="-2" x2="56" y2="-2" stroke="#8A6D1D" stroke-width="0.8" opacity="0.6"/>
+      <line x1="0" y1="-26" x2="0" y2="22" stroke="#8A6D1D" stroke-width="0.8" opacity="0.6"/>
+      <text x="-82" y="4" class="t-sans" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#C9A227" transform="rotate(22 -82 4)">MODELS</text>
+    </g>
+    <g class="plate-3">
+      <polygon points="0,-92 128,-40 0,12 -128,-40" fill="#18171C" stroke="url(#gold-stroke-d)" stroke-width="1.6"/>
+      <polygon points="0,-78 94,-40 0,-2 -94,-40" fill="none" stroke="#E0B21F" stroke-width="0.8" class="shimmer"/>
+      <circle cx="0" cy="-40" r="4" fill="#E0B21F"/>
+      <circle cx="-46" cy="-40" r="2" fill="#C9A227"/>
+      <circle cx="46" cy="-40" r="2" fill="#C9A227"/>
+      <circle cx="0" cy="-58" r="2" fill="#C9A227"/>
+      <circle cx="0" cy="-22" r="2" fill="#C9A227"/>
+      <text x="-82" y="-34" class="t-sans" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#E0B21F" transform="rotate(22 -82 -34)">INTELLIGENCE</text>
+    </g>
+  </g>
+</svg>
