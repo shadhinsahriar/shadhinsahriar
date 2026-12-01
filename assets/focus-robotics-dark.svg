@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 300" width="1400" height="300" role="img" aria-labelledby="foc-robotics-d-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 244" width="1400" height="244" role="img" aria-labelledby="foc-robotics-d-t">
   <title id="foc-robotics-d-t">Focus Area 03: Robotics (Exploring) — sensors, control systems, embedded, computer vision</title>
   <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
-  <rect x="12" y="12" width="1380" height="280" rx="20" fill="#09090B" stroke="#8A6D1D" stroke-width="1.1" opacity="0.62"/>
-  <rect x="2" y="2" width="1380" height="280" rx="20" fill="#141418" stroke="#383122" stroke-width="1.4"/>
+  <rect x="12" y="12" width="1380" height="224" rx="20" fill="#09090B" stroke="#8A6D1D" stroke-width="1.1" opacity="0.62"/>
+  <rect x="2" y="2" width="1380" height="224" rx="20" fill="#141418" stroke="#383122" stroke-width="1.4"/>
   <line x1="42" y1="2" x2="176" y2="2" stroke="#E0B21F" stroke-width="3"/>
-
   <g transform="translate(42, 34)">
     <rect x="0" y="0" width="52" height="52" rx="12" fill="#0B0B0D" stroke="#C9A227" stroke-width="1.5"/>
     <circle cx="18" cy="34" r="4.2" fill="none" stroke="#E0B21F" stroke-width="1.8"/>
@@ -12,14 +11,11 @@
     <path d="M29,12 A10,10 0 0,1 40,23" fill="none" stroke="#E0B21F" stroke-width="1.7"/>
   </g>
   <text x="112" y="55" class="t-sans" font-size="25" font-weight="800" letter-spacing="-0.4" fill="#F7F4EC">Robotics</text>
-  <rect x="212" y="34" width="114" height="28" rx="14" fill="#1F1B11" stroke="#C9A227" stroke-width="1.3"/>
-  <text x="269.0" y="53" text-anchor="middle" class="t-sans" font-size="13" font-weight="800" letter-spacing="1.2" fill="#E0B21F">EXPLORING</text>
+  <rect x="174" y="34" width="114" height="28" rx="14" fill="#1F1B11" stroke="#C9A227" stroke-width="1.3"/>
+  <text x="231.0" y="53" text-anchor="middle" class="t-sans" font-size="13" font-weight="800" letter-spacing="1.2" fill="#E0B21F">EXPLORING</text>
   <text x="112" y="80" class="t-sans" font-size="13.5" font-weight="800" letter-spacing="1.8" fill="#E0B21F">FOCUS AREA 03</text>
-
-  <text x="42" y="124" class="t-sans" font-size="17.5" font-weight="500" fill="#DFDAD0">Beginning to study how perception, feedback loops, and low-level embedded code connect algorithms to hardware.</text>
-  <text x="42" y="152" class="t-sans" font-size="16" font-weight="500" fill="#A8A193">Connecting noisy physical readings and actuator dynamics into responsive, reliable real-world behavior.</text>
-
-  <g transform="translate(42, 184)">
+  <text x="42" y="126" class="t-sans" font-size="18.5" font-weight="500" fill="#DFDAD0">Beginning to study how perception, feedback loops, and low-level embedded code connect algorithms to hardware.</text>
+  <g transform="translate(42, 162)">
     <rect x="0" y="0" width="96" height="36" rx="8" fill="#0B0B0D" stroke="#363022" stroke-width="1.15"/>
     <text x="48.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#E0B21F">Sensors</text>
 <rect x="106" y="0" width="156" height="36" rx="8" fill="#0B0B0D" stroke="#363022" stroke-width="1.15"/>
@@ -28,37 +24,5 @@
     <text x="329.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#E0B21F">Embedded</text>
 <rect x="396" y="0" width="160" height="36" rx="8" fill="#0B0B0D" stroke="#363022" stroke-width="1.15"/>
     <text x="476.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#E0B21F">Computer Vision</text>
-  </g>
-  <text x="42" y="252" class="t-sans" font-size="13.5" font-weight="600" fill="#A8A193">Continuous study • Hands-on experiments • Iterative engineering notes</text>
-
-  <!-- Right Breakdown Panel -->
-  <g transform="translate(852, 26)">
-    <rect x="0" y="0" width="510" height="232" rx="15" fill="#0B0B0D" stroke="#2A251B" stroke-width="1.2"/>
-    <text x="22" y="30" class="t-sans" font-size="12.5" font-weight="800" letter-spacing="1.8" fill="#8A6D1D">PERCEPTION-TO-ACTUATION STACK</text>
-    <line x1="40" y1="54" x2="40" y2="210" stroke="#C9A227" stroke-width="1.2" stroke-dasharray="3 4"/>
-    <g transform="translate(22, 44)">
-      <rect x="0" y="0" width="466" height="36" rx="8" fill="#1C1810" stroke="#C9A227" stroke-width="1.3"/>
-      <circle cx="18" cy="18" r="4" fill="#E0B21F"/>
-      <text x="34" y="23" class="t-sans" font-size="14" font-weight="700" fill="#E0B21F">01 · Sensors & Vision</text>
-      <text x="448" y="23" text-anchor="end" class="t-sans" font-size="13" font-weight="700" fill="#E0B21F">Raw signals & visual perception</text>
-    </g>
-    <g transform="translate(22, 88)">
-      <rect x="0" y="0" width="466" height="36" rx="8" fill="#141418" stroke="#302A1E" stroke-width="1.1"/>
-      <circle cx="18" cy="18" r="4" fill="#C9A227"/>
-      <text x="34" y="23" class="t-sans" font-size="14" font-weight="700" fill="#F7F4EC">02 · State Estimation</text>
-      <text x="448" y="23" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#9E9789">Filtering noise & drift</text>
-    </g>
-    <g transform="translate(22, 132)">
-      <rect x="0" y="0" width="466" height="36" rx="8" fill="#141418" stroke="#302A1E" stroke-width="1.1"/>
-      <circle cx="18" cy="18" r="4" fill="#C9A227"/>
-      <text x="34" y="23" class="t-sans" font-size="14" font-weight="700" fill="#F7F4EC">03 · Control Loops</text>
-      <text x="448" y="23" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#9E9789">Feedback & stability response</text>
-    </g>
-    <g transform="translate(22, 176)">
-      <rect x="0" y="0" width="466" height="36" rx="8" fill="#141418" stroke="#302A1E" stroke-width="1.1"/>
-      <circle cx="18" cy="18" r="4" fill="#8A6D1D"/>
-      <text x="34" y="23" class="t-sans" font-size="14" font-weight="700" fill="#F7F4EC">04 · Embedded Execution</text>
-      <text x="448" y="23" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#9E9789">Low-level firmware & timing</text>
-    </g>
   </g>
 </svg>

@@ -1,72 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 380" width="1400" height="380" role="img" aria-labelledby="proj-l-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 376" width="1400" height="376" role="img" aria-labelledby="proj-l-t">
   <title id="proj-l-t">Project: PustiBondhu AI — Health and nutrition AI system</title>
   <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
-  <rect x="12" y="12" width="1380" height="360" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.65"/>
-  <rect x="2" y="2" width="1380" height="360" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.5"/>
+  <rect x="12" y="12" width="1380" height="356" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.65"/>
+  <rect x="2" y="2" width="1380" height="356" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.5"/>
   <line x1="42" y1="2" x2="210" y2="2" stroke="#E0B21F" stroke-width="3"/>
-
   <g transform="translate(42, 42)">
     <rect x="0" y="0" width="104" height="32" rx="8" fill="#F4EBD0" stroke="#C9A227" stroke-width="1.2"/>
     <text x="52" y="21" text-anchor="middle" class="t-sans" font-size="13.5" font-weight="800" letter-spacing="1.6" fill="#8A6D1D">PROJECT</text>
-
     <rect x="116" y="0" width="164" height="32" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
     <circle cx="132" cy="16" r="4" fill="#C9A227"/>
     <text x="204" y="21" text-anchor="middle" class="t-sans" font-size="13.5" font-weight="600" fill="#464035">In Development</text>
-
-    <rect x="292" y="0" width="234" height="32" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.2"/>
-    <text x="409" y="21" text-anchor="middle" class="t-sans" font-size="13" font-weight="600" fill="#8A6D1D">Backend &amp; AI Pipeline Ready</text>
-
     <text x="0" y="86" class="t-sans" font-size="42" font-weight="800" letter-spacing="-1" fill="#14120C">PustiBondhu AI</text>
-    <text x="0" y="128" class="t-sans" font-size="18.5" font-weight="500" fill="#363128">A health and nutrition AI project designed around grounded dietary</text>
-    <text x="0" y="156" class="t-sans" font-size="18.5" font-weight="500" fill="#363128">guidance—currently in development with the backend and AI pipeline</text>
-    <text x="0" y="184" class="t-sans" font-size="17" font-weight="500" fill="#635C4F">mostly complete across ingestion, retrieval, and response synthesis.</text>
-
-    <g transform="translate(0, 224)">
+    <text x="0" y="128" class="t-sans" font-size="18.5" font-weight="500" fill="#363128">A health and nutrition AI project—currently in development</text>
+    <text x="0" y="156" class="t-sans" font-size="18.5" font-weight="500" fill="#363128">with the backend and AI pipeline mostly complete.</text>
+    <g transform="translate(0, 214)">
       <rect x="0" y="0" width="386" height="48" rx="10" fill="#FFFFFF" stroke="#C9A227" stroke-width="1.4"/>
       <text x="22" y="29.5" class="t-sans" font-size="16" font-weight="600" fill="#8A6D1D">github.com/shadhinsahriar/PustiBondhu-ai</text>
       <text x="358" y="29.5" class="t-sans" font-size="17" font-weight="700" fill="#8A6D1D">↗</text>
     </g>
   </g>
-
   <g transform="translate(772, 34)">
     <rect x="0" y="0" width="590" height="282" rx="15" fill="#FFFFFF" stroke="#E2DAC6" stroke-width="1.2"/>
-    <text x="24" y="30" class="t-sans" font-size="13" font-weight="800" letter-spacing="1.8" fill="#8A6D1D">SYSTEM ARCHITECTURE STACK (6 LAYERS)</text>
+    <text x="24" y="30" class="t-sans" font-size="13" font-weight="800" letter-spacing="1.8" fill="#8A6D1D">SYSTEM ARCHITECTURE STACK</text>
     <line x1="44" y1="54" x2="44" y2="254" stroke="#C9A227" stroke-width="1.2" stroke-dasharray="3 4"/>
     <g transform="translate(24, 44)">
       <rect x="0" y="0" width="542" height="31" rx="7" fill="#F7F5EE" stroke="#E2DAC6" stroke-width="1.1"/>
       <circle cx="20" cy="15.5" r="4" fill="#8A6D1D"/>
-      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">01 · Gateway</text>
-      <text x="524" y="20.5" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#6B6456">API & Request Routing</text>
+      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">Gateway</text>
     </g>
     <g transform="translate(24, 82)">
       <rect x="0" y="0" width="542" height="31" rx="7" fill="#F7F5EE" stroke="#E2DAC6" stroke-width="1.1"/>
       <circle cx="20" cy="15.5" r="4" fill="#C9A227"/>
-      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">02 · Ingestion</text>
-      <text x="524" y="20.5" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#6B6456">Parsing & Chunking</text>
+      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">Ingestion</text>
     </g>
     <g transform="translate(24, 120)">
       <rect x="0" y="0" width="542" height="31" rx="7" fill="#F5ECD1" stroke="#C9A227" stroke-width="1.3"/>
       <circle cx="20" cy="15.5" r="4" fill="#8A6D1D"/>
-      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">03 · AI Core</text>
-      <text x="524" y="20.5" text-anchor="end" class="t-sans" font-size="13" font-weight="700" fill="#8A6D1D">Orchestration & Context</text>
+      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#8A6D1D">AI Core</text>
     </g>
     <g transform="translate(24, 158)">
       <rect x="0" y="0" width="542" height="31" rx="7" fill="#F7F5EE" stroke="#E2DAC6" stroke-width="1.1"/>
       <circle cx="20" cy="15.5" r="4" fill="#C9A227"/>
-      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">04 · Vector Store</text>
-      <text x="524" y="20.5" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#6B6456">Semantic Retrieval</text>
+      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">Vector Store</text>
     </g>
     <g transform="translate(24, 196)">
       <rect x="0" y="0" width="542" height="31" rx="7" fill="#F7F5EE" stroke="#E2DAC6" stroke-width="1.1"/>
       <circle cx="20" cy="15.5" r="4" fill="#C9A227"/>
-      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">05 · LLM</text>
-      <text x="524" y="20.5" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#6B6456">Grounded Synthesis</text>
+      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">LLM</text>
     </g>
     <g transform="translate(24, 234)">
       <rect x="0" y="0" width="542" height="31" rx="7" fill="#F7F5EE" stroke="#E2DAC6" stroke-width="1.1"/>
       <circle cx="20" cy="15.5" r="4" fill="#8A6D1D"/>
-      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">06 · Data</text>
-      <text x="524" y="20.5" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#6B6456">Nutrition Knowledge Base</text>
+      <text x="38" y="20.5" class="t-sans" font-size="14.5" font-weight="700" fill="#14120C">Data</text>
     </g>
   </g>
 </svg>

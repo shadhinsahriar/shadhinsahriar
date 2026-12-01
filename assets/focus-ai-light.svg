@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 300" width="1400" height="300" role="img" aria-labelledby="foc-ai-l-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 244" width="1400" height="244" role="img" aria-labelledby="foc-ai-l-t">
   <title id="foc-ai-l-t">Focus Area 01: Artificial Intelligence — LLMs, RAG, embeddings, AI safety</title>
   <defs><style>.t-sans { font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }</style></defs>
-  <rect x="12" y="12" width="1380" height="280" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.62"/>
-  <rect x="2" y="2" width="1380" height="280" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
+  <rect x="12" y="12" width="1380" height="224" rx="20" fill="#EFECE2" stroke="#8A6D1D" stroke-width="1.1" opacity="0.62"/>
+  <rect x="2" y="2" width="1380" height="224" rx="20" fill="#F7F5EE" stroke="#D9CFAF" stroke-width="1.4"/>
   <line x1="42" y1="2" x2="176" y2="2" stroke="#E0B21F" stroke-width="3"/>
-
   <g transform="translate(42, 34)">
     <rect x="0" y="0" width="52" height="52" rx="12" fill="#FFFFFF" stroke="#C9A227" stroke-width="1.5"/>
     <polygon points="26,12 40,19 26,26 12,19" fill="none" stroke="#8A6D1D" stroke-width="1.8"/>
@@ -14,11 +13,8 @@
   <text x="112" y="55" class="t-sans" font-size="25" font-weight="800" letter-spacing="-0.4" fill="#14120C">Artificial Intelligence</text>
   
   <text x="112" y="80" class="t-sans" font-size="13.5" font-weight="800" letter-spacing="1.8" fill="#8A6D1D">FOCUS AREA 01</text>
-
-  <text x="42" y="124" class="t-sans" font-size="17.5" font-weight="500" fill="#363128">Studying how language models retrieve, ground, and safely reason over structured and unstructured knowledge.</text>
-  <text x="42" y="152" class="t-sans" font-size="16" font-weight="500" fill="#635C4F">Focused on turning raw domain documents into verifiable answers with strong retrieval hygiene and guardrails.</text>
-
-  <g transform="translate(42, 184)">
+  <text x="42" y="126" class="t-sans" font-size="18.5" font-weight="500" fill="#363128">Studying how language models retrieve, ground, and safely reason over structured and unstructured knowledge.</text>
+  <g transform="translate(42, 162)">
     <rect x="0" y="0" width="82" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
     <text x="41.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">LLMs</text>
 <rect x="92" y="0" width="78" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
@@ -27,39 +23,5 @@
     <text x="247.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">Embeddings</text>
 <rect x="324" y="0" width="112" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
     <text x="380.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">AI Safety</text>
-<rect x="446" y="0" width="158" height="36" rx="8" fill="#FFFFFF" stroke="#D6CCB5" stroke-width="1.15"/>
-    <text x="525.0" y="23" text-anchor="middle" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">Prompt Grounding</text>
-  </g>
-  <text x="42" y="252" class="t-sans" font-size="13.5" font-weight="600" fill="#635C4F">Continuous study • Hands-on experiments • Iterative engineering notes</text>
-
-  <!-- Right Breakdown Panel -->
-  <g transform="translate(852, 26)">
-    <rect x="0" y="0" width="510" height="232" rx="15" fill="#FFFFFF" stroke="#E2DAC6" stroke-width="1.2"/>
-    <text x="22" y="30" class="t-sans" font-size="12.5" font-weight="800" letter-spacing="1.8" fill="#8A6D1D">AI PIPELINE & RETRIEVAL FOCUS</text>
-    <line x1="40" y1="54" x2="40" y2="210" stroke="#C9A227" stroke-width="1.2" stroke-dasharray="3 4"/>
-    <g transform="translate(22, 44)">
-      <rect x="0" y="0" width="466" height="36" rx="8" fill="#F5ECD1" stroke="#C9A227" stroke-width="1.3"/>
-      <circle cx="18" cy="18" r="4" fill="#8A6D1D"/>
-      <text x="34" y="23" class="t-sans" font-size="14" font-weight="700" fill="#8A6D1D">01 · Chunking & Indexing</text>
-      <text x="448" y="23" text-anchor="end" class="t-sans" font-size="13" font-weight="700" fill="#8A6D1D">Domain knowledge segmentation</text>
-    </g>
-    <g transform="translate(22, 88)">
-      <rect x="0" y="0" width="466" height="36" rx="8" fill="#F7F5EE" stroke="#E2DAC6" stroke-width="1.1"/>
-      <circle cx="18" cy="18" r="4" fill="#C9A227"/>
-      <text x="34" y="23" class="t-sans" font-size="14" font-weight="700" fill="#14120C">02 · Dense & Hybrid Search</text>
-      <text x="448" y="23" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#6B6456">Semantic vector + context recall</text>
-    </g>
-    <g transform="translate(22, 132)">
-      <rect x="0" y="0" width="466" height="36" rx="8" fill="#F7F5EE" stroke="#E2DAC6" stroke-width="1.1"/>
-      <circle cx="18" cy="18" r="4" fill="#C9A227"/>
-      <text x="34" y="23" class="t-sans" font-size="14" font-weight="700" fill="#14120C">03 · Grounded Generation</text>
-      <text x="448" y="23" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#6B6456">Citation-backed synthesis</text>
-    </g>
-    <g transform="translate(22, 176)">
-      <rect x="0" y="0" width="466" height="36" rx="8" fill="#F7F5EE" stroke="#E2DAC6" stroke-width="1.1"/>
-      <circle cx="18" cy="18" r="4" fill="#8A6D1D"/>
-      <text x="34" y="23" class="t-sans" font-size="14" font-weight="700" fill="#14120C">04 · Safety & Guardrails</text>
-      <text x="448" y="23" text-anchor="end" class="t-sans" font-size="13" font-weight="500" fill="#6B6456">Hallucination & boundary checks</text>
-    </g>
   </g>
 </svg>
